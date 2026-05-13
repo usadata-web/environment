@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Energy and Environment, LLC — Federal Contract Due Diligence</title>
+  <style>
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #1a1a1a;
+  background: #f6f7f9;
+  margin: 0;
+  padding: 24px 16px 64px;
+}
+.container { max-width: 1100px; margin: 0 auto; }
+header { margin-bottom: 28px; }
+h1 { margin: 0 0 4px 0; font-size: 26px; letter-spacing: -0.01em; }
+.subtitle { color: #444; font-size: 15px; }
+.meta { color: #666; font-size: 12px; margin-top: 4px; }
+section {
+  background: white;
+  border: 1px solid #e3e6ea;
+  border-radius: 6px;
+  padding: 18px 22px;
+  margin-bottom: 18px;
+  page-break-inside: avoid;
+}
+h2 { margin: 0 0 12px 0; font-size: 18px; border-bottom: 1px solid #e3e6ea; padding-bottom: 6px; }
+h3 { margin: 16px 0 8px 0; font-size: 14px; color: #333; font-weight: 600; }
+p.note { color: #555; font-size: 12.5px; margin: 4px 0 12px 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+th, td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid #eef1f4;
+  vertical-align: top;
+}
+thead th {
+  background: #f0f3f7;
+  font-weight: 600;
+  color: #2a2f36;
+  border-bottom: 1px solid #d8dde3;
+  white-space: nowrap;
+}
+tbody tr:hover { background: #fafbfc; }
+td.money { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.date { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.piid { font-family: ui-monospace, "SF Mono", Consolas, monospace; white-space: nowrap; font-size: 12.5px; }
+td.piid a { color: #1f5cd6; text-decoration: none; }
+td.piid a:hover { text-decoration: underline; }
+td.outlay-missing { color: #bbb; font-style: italic; }
+td.date.expires-urgent { color: #c0392b; font-weight: 600; }
+td.date.expires-soon { color: #b07f1a; font-weight: 600; }
+td.empty { color: #888; text-align: center; padding: 16px; }
+td.status { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+td.status-active { color: #0a7f1f; }
+td.status-expired { color: #888; }
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.stat {
+  background: #f0f3f7;
+  padding: 10px 12px;
+  border-radius: 5px;
+  border: 1px solid #e3e6ea;
+}
+.stat-label { color: #555; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+.stat-value { font-size: 19px; font-weight: 700; margin-top: 2px; color: #14171a; }
+.stat-sub { font-size: 11.5px; color: #666; margin-top: 2px; }
+.breakdown {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #f9fafb;
+  border-left: 3px solid #4070d6;
+  font-size: 13px;
+}
+.breakdown-row { display: flex; justify-content: space-between; padding: 2px 0; }
+.breakdown-row.total { font-weight: 700; border-top: 1px solid #d8dde3; padding-top: 6px; margin-top: 4px; }
+.idv-group { margin-top: 14px; }
+.idv-group-header {
+  background: #eef2f8;
+  padding: 6px 10px;
+  border-left: 3px solid #4070d6;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+.idv-group-header .piid-label { font-family: ui-monospace, Consolas, monospace; font-weight: 700; }
+td.naics { font-family: ui-monospace, "SF Mono", Consolas, monospace; white-space: nowrap; font-size: 12.5px; color: #333; }
+.bar-cell { width: 200px; vertical-align: middle; }
+.bar-track { background: #eef1f4; border-radius: 3px; height: 14px; position: relative; overflow: hidden; }
+.bar-fill { height: 100%; background: linear-gradient(90deg, #4070d6, #5b8be0); border-radius: 3px; }
+@media print {
+  body { background: white; padding: 0; }
+  section { border: 1px solid #ccc; box-shadow: none; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <h1>Energy and Environment, LLC</h1>
+  <div class="subtitle">Federal Contract Due Diligence · As of 2026-05-13</div>
+  <div class="meta">UEI: QXYJWWM9BFF6 · Source: USAspending.gov Custom Award download (snapshot 2026-05-08)</div>
+</header>
+
+<section>
+  <h2>Executive Summary</h2>
+  <div class="summary-grid">
+    <div class="stat">
+      <div class="stat-label">Active Prime Items</div>
+      <div class="stat-value">12</div>
+      <div class="stat-sub">4 IDV · 8 TO · 0 direct</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">In-Flight Backlog</div>
+      <div class="stat-value">$3,989,285</div>
+      <div class="stat-sub">active obligated − outlayed</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">IDV Pipeline</div>
+      <div class="stat-value">$7,951,243</div>
+      <div class="stat-sub">remaining IDV ceiling (conditional)</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Past Perf. (3 yr)</div>
+      <div class="stat-value">17</div>
+      <div class="stat-sub">$9,802,568 executed</div>
+    </div>
+  </div>
+  <div class="breakdown">
+    <div class="breakdown-row"><strong>In-Flight Backlog</strong> — committed work still being billed</div>
+    <div class="breakdown-row"><span>Active TO/direct obligated (8 items)</span><span>$3,989,285</span></div>
+    <div class="breakdown-row"><span>Outlayed to date (reporting may lag)</span><span>−$0</span></div>
+    <div class="breakdown-row total"><span>In-flight backlog (still to bill)</span><span>$3,989,285</span></div>
+  </div>
+  <div class="breakdown" style="margin-top: 8px; border-left-color: #b07f1a; background: #fdfaf2;">
+    <div class="breakdown-row"><strong>IDV Pipeline</strong> — remaining IDV ceiling, realized only if government issues more task orders</div>
+    <div class="breakdown-row"><span>Sum of (IDV potential ceiling − Σ TO obligated) across 4 active IDVs</span><span>$7,951,243</span></div>
+  </div>
+  <div class="breakdown" style="margin-top: 8px; border-left-color: #888; background: #f6f7f9;">
+    <div class="breakdown-row"><strong>Subawards (ee as sub)</strong></div>
+    <div class="breakdown-row"><span>27 records · 2013–2024</span><span>$4,470,123</span></div>
+  </div>
+  <p class="note">
+    Totals reflect USAspending data as of the 2026-05-08 snapshot.
+    <strong>In-flight backlog</strong> ≈ obligated − outlayed on active task orders / direct awards: dollars already committed that the contractor will collect as work is billed.
+    Note that USAspending's outlay reporting commonly lags actual payments by several months, so the backlog figure may be overstated for recently-obligated work.
+    <strong>IDV pipeline</strong> = potential ceiling − Σ obligated across each active IDV's task orders: capacity the government could direct via future task orders, but is not obligated to use.
+    The two buckets are reported separately because they have different certainty levels.
+    Entire portfolio is 6 IDVs, 31 task orders, 7 direct awards (44 total prime records).
+  </p>
+</section>
+
+<section>
+  <h2>Implied Federal Revenue Profile (Non-IDV)</h2>
+  <p>
+    Estimated annual federal revenue from non-IDV contracts (task orders + direct awards),
+    computed by prorating each contract's <code>total_obligated_amount</code> evenly across
+    its period of performance and summing by calendar year. Approximates what ee's
+    federal-contracting top line might look like year-over-year — useful for inferring
+    revenue trajectory without seeing the company's books.
+  </p>
+
+  <table>
+    <thead>
+      <tr><th>Calendar Year</th><th>Implied Annual Revenue</th><th class='bar-cell'>Relative to peak</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>2019</td><td class='money'>$328,029</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 6.7%;'></div></div></td></tr><tr><td>2020</td><td class='money'>$924,025</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 18.8%;'></div></div></td></tr><tr><td>2021</td><td class='money'>$671,521</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 13.7%;'></div></div></td></tr><tr><td>2022</td><td class='money'>$495,582</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 10.1%;'></div></div></td></tr><tr><td>2023</td><td class='money'>$1,543,687</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 31.4%;'></div></div></td></tr><tr><td>2024 <em>(peak)</em></td><td class='money'>$4,912,900</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 100.0%;'></div></div></td></tr><tr><td>2025</td><td class='money'>$3,889,457</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 79.2%;'></div></div></td></tr><tr><td>2026 <em>(current year)</em></td><td class='money'>$2,933,440</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill bar-fill-green' style='width: 59.7%;'></div></div></td></tr><tr><td>2027 <em>(rolling off — locked-in work only)</em></td><td class='money'>$222,648</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill bar-fill-red' style='width: 4.5%;'></div></div></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout-blue">
+    <strong>Profile reading.</strong> Implied federal revenue peaked at <strong>$4,912,900 in 2024</strong>.
+    The current calendar year (2026) is implying <strong>$2,933,440</strong>.
+    Years beyond 2026 reflect only currently-obligated contracts — the 4 active IDVs hold
+    <strong>$7.95M in remaining ceiling</strong> that could generate new task orders to extend the
+    revenue tail. Without new TOs against those IDVs, currently-obligated work runs nearly to zero
+    by 2027.
+  </div>
+
+  <p class="note">
+    <strong>Methodology.</strong> For each non-IDV contract with a positive obligated amount and
+    valid PoP dates, daily rate = obligated ÷ (PoP end − PoP start in days). Each day in the PoP
+    is attributed at that daily rate to its calendar year. 36 of 38
+    non-IDV contracts had usable obligation + PoP data; 2 were skipped
+    (zero-obligated or missing dates). <strong>This is a back-of-envelope estimate</strong> —
+    actual revenue recognition depends on contract type (FFP bills at milestones, cost-plus and
+    T&amp;M bill monthly) and on physical work progress, which the straight-line proration here
+    does not model. Realized revenue in any given year could differ by ±20–30% from this view.
+    Outlay data (when populated in USAspending) is a more direct revenue proxy but is sparsely
+    reported.
+  </p>
+</section>
+
+<section>
+  <h2>NAICS Breakdown</h2>
+  <p class="note">Distribution of obligated dollars across NAICS codes for the full 44-record portfolio. Percentages computed against total obligated ($15,885,174).</p>
+  <table class=''><thead><tr><th>NAICS</th><th>Description</th><th>Contracts</th><th>Total Obligated</th><th>% of $</th><th>Share</th></tr></thead><tbody>
+<tr><td class='naics'>562910</td><td>REMEDIATION SERVICES</td><td>32</td><td class='money'>$13,234,345</td><td>83.3%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 83.3%;'></div></div></td></tr>
+<tr><td class='naics'>541620</td><td>ENVIRONMENTAL CONSULTING SERVICES</td><td>9</td><td class='money'>$1,405,719</td><td>8.8%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 8.8%;'></div></div></td></tr>
+<tr><td class='naics'>237990</td><td>OTHER HEAVY AND CIVIL ENGINEERING CONSTRUCTION</td><td>1</td><td class='money'>$672,352</td><td>4.2%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 4.2%;'></div></div></td></tr>
+<tr><td class='naics'>561730</td><td>LANDSCAPING SERVICES</td><td>1</td><td class='money'>$489,224</td><td>3.1%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 3.1%;'></div></div></td></tr>
+<tr><td class='naics'>238910</td><td>SITE PREPARATION CONTRACTORS</td><td>1</td><td class='money'>$83,535</td><td>0.5%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width: 0.5%;'></div></div></td></tr>
+</tbody></table>
+</section>
+
+<section>
+  <h2>Active Pipeline — Sorted by Expiration</h2>
+  <p>
+    Two complementary chronological views of ee's active federal work, separated because they answer different questions. <strong>Active IDVs</strong> (master multi-year vehicles, sorted by ordering-period end) define the structural addressable pipeline — they hold capacity for new task orders. <strong>Active Orders</strong> (the task orders + direct awards currently in performance, sorted by PoP end) define in-flight backlog — work already committed that converts to revenue as ee bills. Dates within 180 days are highlighted red, within 365 days amber.
+  </p>
+
+  <h3>Active IDVs (4) — sorted by ordering-period end</h3>
+  <table class=''><thead><tr><th>IDV PIID</th><th>Description</th><th>Sub-Agency</th><th>Ord-Period Ends</th><th>Potential Ceiling</th><th>Σ TO Obligated</th><th>Remaining Capacity</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_W9127823D0085_9700/' target='_blank' rel='noopener'>W9127823D0085</a></td><td>8(A) IDIQ BEST CONTRACT</td><td>Department of the Army</td><td class='date'>2027-09-26 <span style='color:#888; font-size:11px;'>(501d)</span></td><td class='money'>$4,500,000</td><td class='money'>$3,221,585</td><td class='money'>$1,278,415</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127824D0029</a></td><td>THIS IS A BEST IDIQ CONTRACT TO PERFORM VARIOUS C…</td><td>Department of the Army</td><td class='date'>2027-09-29 <span style='color:#888; font-size:11px;'>(504d)</span></td><td class='money'>$4,500,000</td><td class='money'>$3,863,084</td><td class='money'>$636,916</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023D0031</a></td><td>23L-ETS TANKS EAST BASIC CONTRACT</td><td>Department of the Navy</td><td class='date'>2028-08-02 <span style='color:#888; font-size:11px;'>(812d)</span></td><td class='money'>$4,500,000</td><td class='money'>$2,000,058</td><td class='money'>$2,499,942</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945024D0040</a></td><td>24L-NATURAL RESOURCES ETS EAST</td><td>Department of the Navy</td><td class='date'>2029-08-14 <span style='color:#888; font-size:11px;'>(1189d)</span></td><td class='money'>$4,500,000</td><td class='money'>$964,030</td><td class='money'>$3,535,970</td></tr>
+</tbody></table>
+  <div class="breakdown" style="margin-top: 10px;">
+    <div class="breakdown-row total"><span><strong>IDV Pipeline</strong> (sum of Remaining Capacity above; ties to Exec Summary headline; conditional on new TOs)</span><span><strong>$7,951,243</strong></span></div>
+  </div>
+
+  <div class="callout">
+    <strong>Forward-visibility note — IDV remaining capacity converts to revenue only via new task orders.</strong>
+    The 4 active IDVs above carry remaining ceiling capacity that <em>could</em> generate
+    additional task orders, but only if the customer agency issues them. To forecast ee's revenue beyond
+    what's currently obligated, we need <strong>line of sight</strong> into the expected forward TO pipeline
+    against each IDV:
+    <ul style="margin-top: 6px;">
+      <li><strong>N6945024D0040</strong> (Department of the Navy, ord-end 2029-08-14): <strong>$3,535,970</strong> ceiling left · 5 TOs lifetime (4 currently active)</li><li><strong>N6945023D0031</strong> (Department of the Navy, ord-end 2028-08-02): <strong>$2,499,942</strong> ceiling left · 8 TOs lifetime (2 currently active)</li><li><strong>W9127823D0085</strong> (Department of the Army, ord-end 2027-09-26): <strong>$1,278,415</strong> ceiling left · 1 TOs lifetime (0 currently active)</li><li><strong>W9127824D0029</strong> (Department of the Army, ord-end 2027-09-29): <strong>$636,916</strong> ceiling left · 3 TOs lifetime (2 currently active)</li>
+    </ul>
+    <strong>Next steps to develop forward visibility:</strong>
+    <ol style="margin-top: 6px;">
+      <li>Track quarterly TO-obligation flow against each active IDV PIID — early signal of forward revenue (a flat line means the customer is not issuing new TOs against the vehicle).</li>
+      <li>Check SAM.gov forecasts and the customer-agency BD pipeline for upcoming task orders that would fit each IDV's scope.</li>
+      <li>Watch for ordering-period closure risk — if a TO recompete cycle is approaching for one of the parent IDVs (the IDV-establishment event, not the task order), that's the more material event than any individual TO.</li>
+      <li>Cross-check against the broader FY26 USACE / DoD environmental contraction signal — if the customer agency is in a paused-program category (e.g. AF PFAS), even an active IDV may see suppressed new-TO activity.</li>
+    </ol>
+  </div>
+
+  <h3>Active Orders (8) — Task Orders + Direct Awards, sorted by period-of-performance end</h3>
+  <p class="note">
+    Task Orders (under IDV parents) plus standalone Direct Awards currently in performance. <strong>"In-Flight"</strong> = obligated − outlayed = work committed but not yet paid out. Outlayed shown as <em>"—"</em> where USAspending hasn't reported outlay data yet (common; the reporting gap lags Treasury disbursements by months and does not mean zero actual payments — pricing structure such as FFP doesn't materially drive this).
+  </p>
+  <table class=''><thead><tr><th>Type</th><th>PIID</th><th>Parent IDV</th><th>Description</th><th>Sub-Agency</th><th>PoP Ends</th><th>Ceiling</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th></tr></thead><tbody>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0692_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945024F0692</a></td><td class='piid'>N6945023D0031</td><td>24L-AST AND UST REMOVALS, NS MAYPORT, FL</td><td>Department of the Navy</td><td class='date expires-urgent'>2026-07-31 <span style='color:#888; font-size:11px;'>(79d)</span></td><td class='money'>$502,079</td><td class='money'>$502,079</td><td class='money outlay-missing'>—</td><td class='money'>$502,079</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0232_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945025F0232</a></td><td class='piid'>N6945024D0040</td><td>25L-GOPHER TORTOISE &amp; BAT SURVEYS, NAS WHITING …</td><td>Department of the Navy</td><td class='date expires-urgent'>2026-07-31 <span style='color:#888; font-size:11px;'>(79d)</span></td><td class='money'>$97,271</td><td class='money'>$97,271</td><td class='money outlay-missing'>—</td><td class='money'>$97,271</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0351_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945025F0351</a></td><td class='piid'>N6945023D0031</td><td>23L-ETS TANKS EAST BASIC CONTRACT</td><td>Department of the Navy</td><td class='date expires-urgent'>2026-09-30 <span style='color:#888; font-size:11px;'>(140d)</span></td><td class='money'>$739,517</td><td class='money'>$739,517</td><td class='money outlay-missing'>—</td><td class='money'>$739,517</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F1246_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945025F1246</a></td><td class='piid'>N6945024D0040</td><td>VEGETATION REMOVAL FOR AIRFIELD RESILIENCE ON N…</td><td>Department of the Navy</td><td class='date expires-urgent'>2026-09-30 <span style='color:#888; font-size:11px;'>(140d)</span></td><td class='money'>$106,428</td><td class='money'>$106,428</td><td class='money outlay-missing'>—</td><td class='money'>$106,428</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127826F0001_9700_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127826F0001</a></td><td class='piid'>W9127824D0029</td><td>TASK ORDER AT QUANTICO MCB FOR MOLD REMEDIATION…</td><td>Department of the Army</td><td class='date expires-soon'>2026-11-17 <span style='color:#888; font-size:11px;'>(188d)</span></td><td class='money'>$1,595,756</td><td class='money'>$1,595,756</td><td class='money outlay-missing'>—</td><td class='money'>$1,595,756</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0254_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945025F0254</a></td><td class='piid'>N6945024D0040</td><td>IMPROVE GOPHER TORTOISE HABITAT</td><td>Department of the Navy</td><td class='date expires-soon'>2026-12-31 <span style='color:#888; font-size:11px;'>(232d)</span></td><td class='money'>$121,722</td><td class='money'>$121,722</td><td class='money outlay-missing'>—</td><td class='money'>$121,722</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127825FA196_9700_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127825FA196</a></td><td class='piid'>W9127824D0029</td><td>BMP MAINTENANCE SERVICES UNDER MS4 PERMIT MARIN…</td><td>Department of the Army</td><td class='date expires-soon'>2027-03-14 <span style='color:#888; font-size:11px;'>(305d)</span></td><td class='money'>$325,378</td><td class='money'>$325,378</td><td class='money outlay-missing'>—</td><td class='money'>$325,378</td></tr>
+<tr><td>Task Order</td><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N4008525F0771_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N4008525F0771</a></td><td class='piid'>N6945024D0040</td><td>THE PURPOSE OF THIS TASK ORDER IS ASSESSMENT OF…</td><td>Department of the Navy</td><td class='date'>2027-09-30 <span style='color:#888; font-size:11px;'>(505d)</span></td><td class='money'>$501,133</td><td class='money'>$501,133</td><td class='money outlay-missing'>—</td><td class='money'>$501,133</td></tr>
+</tbody></table>
+  <div class="breakdown" style="margin-top: 10px;">
+    <div class="breakdown-row total"><span><strong>In-Flight Backlog</strong> (sum of In-Flight column above; ties to Exec Summary headline)</span><span><strong>$3,989,285</strong></span></div>
+  </div>
+
+  <div class="breakdown" style="margin-top: 14px; border-left-color: #888;">
+    <div class="breakdown-row total"><span>Total potential forward revenue (IDV Pipeline + In-Flight Backlog)</span><span>$11,940,527</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Active IDVs (4)</h2>
+  <p class="note">IDVs whose ordering period has not yet ended. Remaining = potential ceiling − sum of obligated across all task orders (active and expired).</p>
+  <table class=''><thead><tr><th>IDV PIID</th><th>Awarding Sub-Agency</th><th>Awarding Office</th><th>NAICS</th><th>Pricing</th><th>Ordering Period End</th><th>Potential Ceiling</th><th>Σ TO Obligated</th><th>Remaining</th><th>Active / Total TOs</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_W9127823D0085_9700/' target='_blank' rel='noopener'>W9127823D0085</a></td><td>Department of the Army</td><td>W074 ENDIST MOBILE</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2027-09-26</td><td class='money'>$4,500,000</td><td class='money'>$3,221,585</td><td class='money'>$1,278,415</td><td>0 / 1</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127824D0029</a></td><td>Department of the Army</td><td>W074 ENDIST MOBILE</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2027-09-29</td><td class='money'>$4,500,000</td><td class='money'>$3,863,084</td><td class='money'>$636,916</td><td>2 / 3</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023D0031</a></td><td>Department of the Navy</td><td>NAVFACSYSCOM SOUTHEAST</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2028-08-02</td><td class='money'>$4,500,000</td><td class='money'>$2,000,058</td><td class='money'>$2,499,942</td><td>2 / 8</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_IDV_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945024D0040</a></td><td>Department of the Navy</td><td>NAVFACSYSCOM SOUTHEAST</td><td class='naics'>541620</td><td>FIRM FIXED PRICE</td><td class='date'>2029-08-14</td><td class='money'>$4,500,000</td><td class='money'>$964,030</td><td class='money'>$3,535,970</td><td>4 / 5</td></tr>
+</tbody></table>
+</section>
+
+<section>
+  <h2>Task Orders on IDVs (31 total)</h2>
+  <p class="note">Grouped by parent IDV. Active IDVs listed first. The per-IDV header line shows customer, ceiling utilization, and recent TO cadence — so you can quickly assess whether the vehicle is being regularly drawn down or sitting idle. "TOs in past 12 months" is colored green (≥2), amber (1), or red (0).</p>
+  
+<div class="idv-group">
+  <div class="idv-group-header">
+    <div><strong>Parent IDV</strong> <span class="piid-label">N6945023D0031</span> — <strong>Navy</strong> · ordering period active until 2028-08-02</div>
+    <div style="font-size: 12px; margin-top: 4px; color: #555; line-height: 1.6;">
+      Ceiling <strong>$4,500,000</strong> ·
+      Used <strong>$2,000,058</strong> (44%) ·
+      Remaining <strong>$2,499,942</strong> ·
+      8 TOs lifetime (2 currently active) ·
+      <span style='color:#c0392b;'>no TOs in past 12 months</span> ·
+      latest TO start 2025-05-06
+    </div>
+  </div>
+  <table class=''><thead><tr><th>TO PIID</th><th>Description</th><th>NAICS</th><th>POP Start</th><th>POP End</th><th>Pricing</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th><th>Status</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0351_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945025F0351</a></td><td>23L-ETS TANKS EAST BASIC CONTRACT</td><td class='naics'>562910</td><td class='date'>2025-05-06</td><td class='date'>2026-09-30</td><td>FIRM FIXED PRICE</td><td class='money'>$739,517</td><td class='money outlay-missing'>—</td><td class='money'>$739,517</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0692_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945024F0692</a></td><td>24L-AST AND UST REMOVALS, NS MAYPORT, FL</td><td class='naics'>562910</td><td class='date'>2024-07-31</td><td class='date'>2026-07-31</td><td>FIRM FIXED PRICE</td><td class='money'>$502,079</td><td class='money outlay-missing'>—</td><td class='money'>$502,079</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0182_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945025F0182</a></td><td>25L-TANK REPAIRS, NAS JRB NEW ORLEANS, LA</td><td class='naics'>562910</td><td class='date'>2025-01-30</td><td class='date'>2025-12-30</td><td>FIRM FIXED PRICE</td><td class='money'>$60,295</td><td class='money outlay-missing'>—</td><td class='money'>$60,295</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0845_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945024F0845</a></td><td>24L-PWT STATION DEMOLITION-BLDG 303, NAS MERIDIAN, MS</td><td class='naics'>562910</td><td class='date'>2024-09-19</td><td class='date'>2025-09-18</td><td>FIRM FIXED PRICE</td><td class='money'>$156,356</td><td class='money outlay-missing'>—</td><td class='money'>$156,356</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945023F0939_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023F0939</a></td><td>23L-VARIOUS TANK REPAIRS AT NAS JAX</td><td class='naics'>562910</td><td class='date'>2023-09-11</td><td class='date'>2025-06-15</td><td>FIRM FIXED PRICE</td><td class='money'>$158,050</td><td class='money outlay-missing'>—</td><td class='money'>$158,050</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0839_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945024F0839</a></td><td>24L-ABOVEGROUND STORAGE TANK FUEL REMOVAL AND DISPOSAL…</td><td class='naics'>562910</td><td class='date'>2024-09-13</td><td class='date'>2025-03-13</td><td>FIRM FIXED PRICE</td><td class='money'>$5,967</td><td class='money outlay-missing'>—</td><td class='money'>$5,967</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945023F0776_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023F0776</a></td><td>23L-1683 DIESEL TANK REPLACEMENT, NSA MID-SOUTH, TN</td><td class='naics'>562910</td><td class='date'>2023-08-03</td><td class='date'>2025-02-01</td><td>FIRM FIXED PRICE</td><td class='money'>$165,423</td><td class='money outlay-missing'>—</td><td class='money'>$165,423</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945023F0934_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023F0934</a></td><td>23L-ADDRESS CORROSION AND RECOAT NAS KW BOCA CHICA NEX…</td><td class='naics'>562910</td><td class='date'>2023-09-07</td><td class='date'>2024-07-28</td><td>FIRM FIXED PRICE</td><td class='money'>$212,371</td><td class='money outlay-missing'>—</td><td class='money'>$212,371</td><td class='status status-expired'>expired</td></tr>
+</tbody></table>
+</div>
+
+<div class="idv-group">
+  <div class="idv-group-header">
+    <div><strong>Parent IDV</strong> <span class="piid-label">N6945024D0040</span> — <strong>Navy</strong> · ordering period active until 2029-08-14</div>
+    <div style="font-size: 12px; margin-top: 4px; color: #555; line-height: 1.6;">
+      Ceiling <strong>$4,500,000</strong> ·
+      Used <strong>$964,030</strong> (21%) ·
+      Remaining <strong>$3,535,970</strong> ·
+      5 TOs lifetime (4 currently active) ·
+      <span style='color:#0a7f1f;'>3 TOs in past 12 months</span> ·
+      latest TO start 2025-09-02
+    </div>
+  </div>
+  <table class=''><thead><tr><th>TO PIID</th><th>Description</th><th>NAICS</th><th>POP Start</th><th>POP End</th><th>Pricing</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th><th>Status</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N4008525F0771_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N4008525F0771</a></td><td>THE PURPOSE OF THIS TASK ORDER IS ASSESSMENT OF NEW IN…</td><td class='naics'>541620</td><td class='date'>2025-08-28</td><td class='date'>2027-09-30</td><td>FIRM FIXED PRICE</td><td class='money'>$501,133</td><td class='money outlay-missing'>—</td><td class='money'>$501,133</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0254_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945025F0254</a></td><td>IMPROVE GOPHER TORTOISE HABITAT</td><td class='naics'>541620</td><td class='date'>2025-05-16</td><td class='date'>2026-12-31</td><td>FIRM FIXED PRICE</td><td class='money'>$121,722</td><td class='money outlay-missing'>—</td><td class='money'>$121,722</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F1246_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945025F1246</a></td><td>VEGETATION REMOVAL FOR AIRFIELD RESILIENCE ON NAVAL AI…</td><td class='naics'>541620</td><td class='date'>2025-09-02</td><td class='date'>2026-09-30</td><td>FIRM FIXED PRICE</td><td class='money'>$106,428</td><td class='money outlay-missing'>—</td><td class='money'>$106,428</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0232_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945025F0232</a></td><td>25L-GOPHER TORTOISE &amp; BAT SURVEYS, NAS WHITING FIELD, …</td><td class='naics'>541620</td><td class='date'>2025-03-20</td><td class='date'>2026-07-31</td><td>FIRM FIXED PRICE</td><td class='money'>$97,271</td><td class='money outlay-missing'>—</td><td class='money'>$97,271</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0767_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945024F0767</a></td><td>24L-BAT AND BIRD SURVEYS AND INVASIVE PLANT TREATMENT,…</td><td class='naics'>541620</td><td class='date'>2024-08-15</td><td class='date'>2026-03-31</td><td>FIRM FIXED PRICE</td><td class='money'>$137,476</td><td class='money outlay-missing'>—</td><td class='money'>$137,476</td><td class='status status-expired'>expired</td></tr>
+</tbody></table>
+</div>
+
+<div class="idv-group">
+  <div class="idv-group-header">
+    <div><strong>Parent IDV</strong> <span class="piid-label">W9127823D0085</span> — <strong>Army</strong> · ordering period active until 2027-09-26</div>
+    <div style="font-size: 12px; margin-top: 4px; color: #555; line-height: 1.6;">
+      Ceiling <strong>$4,500,000</strong> ·
+      Used <strong>$3,221,585</strong> (72%) ·
+      Remaining <strong>$1,278,415</strong> ·
+      1 TOs lifetime (0 currently active) ·
+      <span style='color:#c0392b;'>no TOs in past 12 months</span> ·
+      latest TO start 2023-09-28
+    </div>
+  </div>
+  <table class=''><thead><tr><th>TO PIID</th><th>Description</th><th>NAICS</th><th>POP Start</th><th>POP End</th><th>Pricing</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th><th>Status</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0481_9700_W9127823D0085_9700/' target='_blank' rel='noopener'>W9127823F0481</a></td><td>TASK ORDER FOR FY23 ENVIRONMENTAL SUPPORT FOR BACKFLOW…</td><td class='naics'>562910</td><td class='date'>2023-09-28</td><td class='date'>2025-06-06</td><td>FIRM FIXED PRICE</td><td class='money'>$3,221,585</td><td class='money outlay-missing'>—</td><td class='money'>$3,221,585</td><td class='status status-expired'>expired</td></tr>
+</tbody></table>
+</div>
+
+<div class="idv-group">
+  <div class="idv-group-header">
+    <div><strong>Parent IDV</strong> <span class="piid-label">W9127824D0029</span> — <strong>Army</strong> · ordering period active until 2027-09-29</div>
+    <div style="font-size: 12px; margin-top: 4px; color: #555; line-height: 1.6;">
+      Ceiling <strong>$4,500,000</strong> ·
+      Used <strong>$3,863,084</strong> (86%) ·
+      Remaining <strong>$636,916</strong> ·
+      3 TOs lifetime (2 currently active) ·
+      <span style='color:#0a7f1f;'>2 TOs in past 12 months</span> ·
+      latest TO start 2025-11-17
+    </div>
+  </div>
+  <table class=''><thead><tr><th>TO PIID</th><th>Description</th><th>NAICS</th><th>POP Start</th><th>POP End</th><th>Pricing</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th><th>Status</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127825FA196_9700_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127825FA196</a></td><td>BMP MAINTENANCE SERVICES UNDER MS4 PERMIT MARINE CORPS…</td><td class='naics'>562910</td><td class='date'>2025-09-12</td><td class='date'>2027-03-14</td><td>FIRM FIXED PRICE</td><td class='money'>$325,378</td><td class='money outlay-missing'>—</td><td class='money'>$325,378</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127826F0001_9700_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127826F0001</a></td><td>TASK ORDER AT QUANTICO MCB FOR MOLD REMEDIATION AT BUI…</td><td class='naics'>562910</td><td class='date'>2025-11-17</td><td class='date'>2026-11-17</td><td>FIRM FIXED PRICE</td><td class='money'>$1,595,756</td><td class='money outlay-missing'>—</td><td class='money'>$1,595,756</td><td class='status status-active'>active</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127824F0412_9700_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127824F0412</a></td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD FY24 REGION…</td><td class='naics'>562910</td><td class='date'>2024-09-30</td><td class='date'>2026-04-01</td><td>FIRM FIXED PRICE</td><td class='money'>$1,941,950</td><td class='money outlay-missing'>—</td><td class='money'>$1,941,950</td><td class='status status-expired'>expired</td></tr>
+</tbody></table>
+</div>
+
+<div class="idv-group">
+  <div class="idv-group-header">
+    <div><strong>Parent IDV</strong> <span class="piid-label">W9127820D0068</span> — <strong>Army</strong> · ordering period closed (2024-07-27)</div>
+    <div style="font-size: 12px; margin-top: 4px; color: #555; line-height: 1.6;">
+      Ceiling <strong>$4,400,000</strong> ·
+      Used <strong>$4,066,322</strong> (92%) ·
+      Remaining <strong>$333,678</strong> ·
+      12 TOs lifetime (0 currently active) ·
+      <span style='color:#c0392b;'>no TOs in past 12 months</span> ·
+      latest TO start 2024-06-06
+    </div>
+  </div>
+  <table class=''><thead><tr><th>TO PIID</th><th>Description</th><th>NAICS</th><th>POP Start</th><th>POP End</th><th>Pricing</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th><th>Status</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0338_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127823F0338</a></td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD REMEDIAL SE…</td><td class='naics'>562910</td><td class='date'>2023-09-13</td><td class='date'>2025-03-10</td><td>FIRM FIXED PRICE</td><td class='money'>$2,454,137</td><td class='money outlay-missing'>—</td><td class='money'>$2,454,137</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127824F0114_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127824F0114</a></td><td>THE PURPOSE OF THIS TASK ORDER IS TO PERFORM SITE MAIN…</td><td class='naics'>562910</td><td class='date'>2024-06-06</td><td class='date'>2025-02-06</td><td>FIRM FIXED PRICE</td><td class='money'>$502,474</td><td class='money outlay-missing'>—</td><td class='money'>$502,474</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0275_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127823F0275</a></td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD ASBESTOS SU…</td><td class='naics'>562910</td><td class='date'>2023-08-09</td><td class='date'>2024-08-09</td><td>FIRM FIXED PRICE</td><td class='money'>$77,832</td><td class='money outlay-missing'>—</td><td class='money'>$77,832</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127820F0278_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127820F0278</a></td><td>IDIQ BEST CONTRACT MINIMUM GUARANTEE.</td><td class='naics'>562910</td><td class='date'>2020-07-27</td><td class='date'>2024-07-27</td><td>FIRM FIXED PRICE</td><td class='money'>$0</td><td class='money outlay-missing'>—</td><td class='money'>$0</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0075_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127823F0075</a></td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD 2022-2023 O…</td><td class='naics'>562910</td><td class='date'>2023-01-27</td><td class='date'>2024-03-22</td><td>FIRM FIXED PRICE</td><td class='money'>$108,698</td><td class='money outlay-missing'>—</td><td class='money'>$108,698</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127822F0174_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127822F0174</a></td><td>THE PURPOSE OF THIS TASK ORDER IS TO COMPLETE AN INSPE…</td><td class='naics'>562910</td><td class='date'>2022-07-08</td><td class='date'>2023-07-07</td><td>FIRM FIXED PRICE</td><td class='money'>$248,450</td><td class='money'>$0</td><td class='money'>$248,450</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127822F0107_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127822F0107</a></td><td>FY22 SITE MAINTENANCE AND GENERAL UPKEEP</td><td class='naics'>562910</td><td class='date'>2022-04-28</td><td class='date'>2022-11-30</td><td>FIRM FIXED PRICE</td><td class='money'>$81,253</td><td class='money'>$32,501</td><td class='money'>$48,752</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127821F0347_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127821F0347</a></td><td>2021-2022 TASK ORDER OU1, PIONEER SAND SUPERFUND SITE</td><td class='naics'>562910</td><td class='date'>2021-09-14</td><td class='date'>2022-11-08</td><td>FIRM FIXED PRICE</td><td class='money'>$81,669</td><td class='money'>$19,600</td><td class='money'>$62,069</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127821F0196_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127821F0196</a></td><td>FY21 STORMWATER PROGRAM SUPPORT GSA RG4</td><td class='naics'>562910</td><td class='date'>2021-06-23</td><td class='date'>2022-06-22</td><td>FIRM FIXED PRICE</td><td class='money'>$240,958</td><td class='money'>$34,766</td><td class='money'>$206,192</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127821F0157_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127821F0157</a></td><td>FY21 ENVIRONMENTAL COMPLIANCE BLDG 755 SUPPORT AT MINN…</td><td class='naics'>562910</td><td class='date'>2021-05-14</td><td class='date'>2022-05-13</td><td>FIRM FIXED PRICE</td><td class='money'>$88,206</td><td class='money outlay-missing'>—</td><td class='money'>$88,206</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127821F0163_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127821F0163</a></td><td>FY21 SITE MAINTENANCE &amp; GENERAL UPKEEP AT THE ACW-PENS…</td><td class='naics'>562910</td><td class='date'>2021-05-14</td><td class='date'>2021-12-31</td><td>FIRM FIXED PRICE</td><td class='money'>$159,130</td><td class='money'>$0</td><td class='money'>$159,130</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127821F0014_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127821F0014</a></td><td>ASBESTOS SURVEYS FOR BLDGS. 6105&amp;6106</td><td class='naics'>562910</td><td class='date'>2020-11-23</td><td class='date'>2021-05-19</td><td>FIRM FIXED PRICE</td><td class='money'>$23,515</td><td class='money outlay-missing'>—</td><td class='money'>$23,515</td><td class='status status-expired'>expired</td></tr>
+</tbody></table>
+</div>
+
+<div class="idv-group">
+  <div class="idv-group-header">
+    <div><strong>Parent IDV</strong> <span class="piid-label">W912EP17D0002</span> — <strong>Army</strong> · ordering period closed (2021-10-20)</div>
+    <div style="font-size: 12px; margin-top: 4px; color: #555; line-height: 1.6;">
+      Ceiling <strong>$50,000,000</strong> ·
+      Used <strong>$75,870</strong> (0%) ·
+      Remaining <strong>$49,924,130</strong> ·
+      2 TOs lifetime (0 currently active) ·
+      <span style='color:#c0392b;'>no TOs in past 12 months</span> ·
+      latest TO start 2020-08-05
+    </div>
+  </div>
+  <table class=''><thead><tr><th>TO PIID</th><th>Description</th><th>NAICS</th><th>POP Start</th><th>POP End</th><th>Pricing</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th><th>Status</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127820F0283_9700_W912EP17D0002_9700/' target='_blank' rel='noopener'>W9127820F0283</a></td><td>TASK ORDER FOR THE OPERABLE UNIT 1 AT THE PIONEER SAND…</td><td class='naics'>562910</td><td class='date'>2020-08-05</td><td class='date'>2021-09-29</td><td>FIRM FIXED PRICE</td><td class='money'>$75,870</td><td class='money outlay-missing'>—</td><td class='money'>$75,870</td><td class='status status-expired'>expired</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_0001_9700_W912EP17D0002_9700/' target='_blank' rel='noopener'>0001</a></td><td>IGF::OT::IGF MINIMUM GUARANTEE BASE PERIOD</td><td class='naics'>562910</td><td class='date'>2016-10-22</td><td class='date'>2019-10-20</td><td>FIRM FIXED PRICE</td><td class='money'>$0</td><td class='money outlay-missing'>—</td><td class='money'>$0</td><td class='status status-expired'>expired</td></tr>
+</tbody></table>
+</div>
+
+</section>
+
+<section>
+  <h2>Active Direct Awards (0)</h2>
+  <p class="note">Standalone contracts (no IDV parent) whose period of performance has not yet ended.</p>
+  <table class=''><thead><tr><th>PIID</th><th>Description</th><th>Awarding Sub-Agency</th><th>NAICS</th><th>Pricing</th><th>POP Start</th><th>POP End</th><th>Obligated</th><th>Outlayed</th><th>In-Flight</th></tr></thead><tbody>
+<tr><td colspan='10' class='empty'>(none)</td></tr>
+</tbody></table>
+</section>
+
+<section>
+  <h2>Past Performance — Expired in Last 3 Years (17)</h2>
+  <p class="note">Contracts whose period of performance ended between 2023-05-13 and 2026-05-13. Total obligated across these: $9,802,568.</p>
+  <table class=''><thead><tr><th>PIID</th><th>Parent IDV</th><th>Description</th><th>Awarding Sub-Agency</th><th>NAICS</th><th>Pricing</th><th>POP End</th><th>Obligated</th><th>Outlayed</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127824F0412_9700_W9127824D0029_9700/' target='_blank' rel='noopener'>W9127824F0412</a></td><td class='piid'>W9127824D0029</td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD FY24 R…</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2026-04-01</td><td class='money'>$1,941,950</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0767_9700_N6945024D0040_9700/' target='_blank' rel='noopener'>N6945024F0767</a></td><td class='piid'>N6945024D0040</td><td>24L-BAT AND BIRD SURVEYS AND INVASIVE PLANT TREAT…</td><td>Department of the Navy</td><td class='naics'>541620</td><td>FIRM FIXED PRICE</td><td class='date'>2026-03-31</td><td class='money'>$137,476</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945025F0182_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945025F0182</a></td><td class='piid'>N6945023D0031</td><td>25L-TANK REPAIRS, NAS JRB NEW ORLEANS, LA</td><td>Department of the Navy</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-12-30</td><td class='money'>$60,295</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0845_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945024F0845</a></td><td class='piid'>N6945023D0031</td><td>24L-PWT STATION DEMOLITION-BLDG 303, NAS MERIDIAN…</td><td>Department of the Navy</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-09-18</td><td class='money'>$156,356</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945023F0939_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023F0939</a></td><td class='piid'>N6945023D0031</td><td>23L-VARIOUS TANK REPAIRS AT NAS JAX</td><td>Department of the Navy</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-06-15</td><td class='money'>$158,050</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0481_9700_W9127823D0085_9700/' target='_blank' rel='noopener'>W9127823F0481</a></td><td class='piid'>W9127823D0085</td><td>TASK ORDER FOR FY23 ENVIRONMENTAL SUPPORT FOR BAC…</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-06-06</td><td class='money'>$3,221,585</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945024F0839_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945024F0839</a></td><td class='piid'>N6945023D0031</td><td>24L-ABOVEGROUND STORAGE TANK FUEL REMOVAL AND DIS…</td><td>Department of the Navy</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-03-13</td><td class='money'>$5,967</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0338_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127823F0338</a></td><td class='piid'>W9127820D0068</td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD REMEDI…</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-03-10</td><td class='money'>$2,454,137</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127824F0114_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127824F0114</a></td><td class='piid'>W9127820D0068</td><td>THE PURPOSE OF THIS TASK ORDER IS TO PERFORM SITE…</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-02-06</td><td class='money'>$502,474</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945023F0776_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023F0776</a></td><td class='piid'>N6945023D0031</td><td>23L-1683 DIESEL TANK REPLACEMENT, NSA MID-SOUTH, …</td><td>Department of the Navy</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2025-02-01</td><td class='money'>$165,423</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0275_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127823F0275</a></td><td class='piid'>W9127820D0068</td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD ASBEST…</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2024-08-09</td><td class='money'>$77,832</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945023F0934_9700_N6945023D0031_9700/' target='_blank' rel='noopener'>N6945023F0934</a></td><td class='piid'>N6945023D0031</td><td>23L-ADDRESS CORROSION AND RECOAT NAS KW BOCA CHIC…</td><td>Department of the Navy</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2024-07-28</td><td class='money'>$212,371</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127820F0278_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127820F0278</a></td><td class='piid'>W9127820D0068</td><td>IDIQ BEST CONTRACT MINIMUM GUARANTEE.</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2024-07-27</td><td class='money'>$0</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127823F0075_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127823F0075</a></td><td class='piid'>W9127820D0068</td><td>THE PURPOSE OF THIS TASK ORDER IS TO AWARD 2022-2…</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2024-03-22</td><td class='money'>$108,698</td><td class='money outlay-missing'>—</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_140P5120P0122_1443_-NONE-_-NONE-/' target='_blank' rel='noopener'>140P5120P0122</a></td><td class='piid'>—</td><td>ENVIRONMENTAL ASSESSMENT FOR CRAB ISLAND AREA</td><td>National Park Service</td><td class='naics'>541620</td><td>FIRM FIXED PRICE</td><td class='date'>2023-10-30</td><td class='money'>$267,970</td><td class='money'>$267,970</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_W9127822F0174_9700_W9127820D0068_9700/' target='_blank' rel='noopener'>W9127822F0174</a></td><td class='piid'>W9127820D0068</td><td>THE PURPOSE OF THIS TASK ORDER IS TO COMPLETE AN …</td><td>Department of the Army</td><td class='naics'>562910</td><td>FIRM FIXED PRICE</td><td class='date'>2023-07-07</td><td class='money'>$248,450</td><td class='money'>$0</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_140P5523C0004_1443_-NONE-_-NONE-/' target='_blank' rel='noopener'>140P5523C0004</a></td><td class='piid'>—</td><td>DEMOLISH AND REMOVE REMAINS OF A COMMUNICATION TO…</td><td>National Park Service</td><td class='naics'>238910</td><td>FIRM FIXED PRICE</td><td class='date'>2023-06-01</td><td class='money'>$83,535</td><td class='money'>$83,535</td></tr>
+</tbody></table>
+</section>
+
+<section>
+  <h2>Subawards — ee as Subcontractor (27)</h2>
+  <p class="note">Contracts where Energy and Environment, LLC was the subawardee on someone else's prime award. Useful as past-performance evidence. Total subaward value: $4,470,123.</p>
+  <table class=''><thead><tr><th>Subaward #</th><th>Action Date</th><th>Prime Awardee</th><th>Prime PIID</th><th>Prime Awarding Agency</th><th>Description</th><th>Sub POP End</th><th>Subaward Amount</th></tr></thead><tbody>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_N6945022F0773_9700_N6247022D0005_9700/' target='_blank' rel='noopener'>25S32879AU65</a></td><td class='date'>2024-12-19</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>N6945022F0773</td><td>Department of Defense (DOD)</td><td>BIOLOGICAL ASSESSMENT SERVICES</td><td class='date'>—</td><td class='money'>$114,700</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_80MSFC24F0002_8000_80MSFC19D0021_8000/' target='_blank' rel='noopener'>148051762</a></td><td class='date'>2024-01-12</td><td>CH2M HILL, INC.</td><td class='piid'>80MSFC24F0002</td><td>National Aeronautics and Spac…</td><td>REMEDIATION SERVICES</td><td class='date'>—</td><td class='money'>$70,638</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_FA481918C6001_9700_-NONE-_-NONE-/' target='_blank' rel='noopener'>20HAL00491</a></td><td class='date'>2022-11-30</td><td>ALUTIIQ COMMERCIAL ENTERPRISES LLC</td><td class='piid'>FA481918C6001</td><td>Department of Defense (DOD)</td><td>CLEAN CERTIFIED FILL DIRT</td><td class='date'>—</td><td class='money'>$32,400</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_FA481918C6001_9700_-NONE-_-NONE-/' target='_blank' rel='noopener'>20HAL00491</a></td><td class='date'>2022-11-30</td><td>ALUTIIQ COMMERCIAL ENTERPRISES LLC</td><td class='piid'>FA481918C6001</td><td>Department of Defense (DOD)</td><td>CLEAN CERTIFIED FILL DIRT</td><td class='date'>—</td><td class='money'>$32,400</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_FA481918C6001_9700_-NONE-_-NONE-/' target='_blank' rel='noopener'>20HAL00491</a></td><td class='date'>2022-11-30</td><td>ALUTIIQ COMMERCIAL ENTERPRISES LLC</td><td class='piid'>FA481918C6001</td><td>Department of Defense (DOD)</td><td>CLEAN CERTIFIED FILL DIRT</td><td class='date'>—</td><td class='money'>$32,400</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_FA481918C6001_9700_-NONE-_-NONE-/' target='_blank' rel='noopener'>20HAL00491</a></td><td class='date'>2022-11-30</td><td>ALUTIIQ COMMERCIAL ENTERPRISES LLC</td><td class='piid'>FA481918C6001</td><td>Department of Defense (DOD)</td><td>CLEAN CERTIFIED FILL DIRT</td><td class='date'>—</td><td class='money'>$32,400</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM68_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>99323</a></td><td class='date'>2018-02-21</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM68</td><td>Department of Defense (DOD)</td><td>TRANSPORTATION AND DISPOSAL OF NON-HAZARDOUS SOIL</td><td class='date'>—</td><td class='money'>$48,910</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM68_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>99323</a></td><td class='date'>2018-02-21</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM68</td><td>Department of Defense (DOD)</td><td>TRANSPORTATION AND DISPOSAL OF NON-HAZARDOUS SOIL</td><td class='date'>—</td><td class='money'>$44,035</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM68_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>99323</a></td><td class='date'>2018-02-21</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM68</td><td>Department of Defense (DOD)</td><td>TRANSPORTATION AND DISPOSAL OF NON-HAZARDOUS SOIL</td><td class='date'>—</td><td class='money'>$44,725</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM57_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S16115GV01</a></td><td class='date'>2015-04-02</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM57</td><td>Department of Defense (DOD)</td><td>DRILLING &amp; SOIL GAS SAMPLING SERVICES</td><td class='date'>—</td><td class='money'>$119,800</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM57_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>48777</a></td><td class='date'>2014-09-18</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM57</td><td>Department of Defense (DOD)</td><td>SONIC DRILLING FOR SOIL SAMPLING SERVICES; AWARDE…</td><td class='date'>—</td><td class='money'>$310,116</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM44_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>48672</a></td><td class='date'>2014-08-23</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM44</td><td>Department of Defense (DOD)</td><td>AWARD DATE 8/23/13; DRILLING ACTIVITIES, SOIL GAS…</td><td class='date'>—</td><td class='money'>$314,103</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM57_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S16115GV01</a></td><td class='date'>2013-09-18</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM57</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICES</td><td class='date'>—</td><td class='money'>$260,766</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM57_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S16115GV01</a></td><td class='date'>2013-09-18</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM57</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICES</td><td class='date'>—</td><td class='money'>$260,766</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM57_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S16115GV01</a></td><td class='date'>2013-09-18</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM57</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICES</td><td class='date'>—</td><td class='money'>$260,766</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM44_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S-16042-GV01</a></td><td class='date'>2013-08-23</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM44</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICES AND SOIL GAS SAMPLING</td><td class='date'>—</td><td class='money'>$449,650</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM44_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S-16042-GV01</a></td><td class='date'>2013-08-23</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM44</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICES AND SOIL GAS SAMPLING</td><td class='date'>—</td><td class='money'>$449,650</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM09_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15730GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM09</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICES</td><td class='date'>—</td><td class='money'>$41,450</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+<tr><td class='piid'><a href='https://www.usaspending.gov/award/CONT_AWD_JM13_9700_N6247011D8013_9700/' target='_blank' rel='noopener'>13S15716GV01</a></td><td class='date'>2013-04-01</td><td>RESOLUTION CONSULTANTS, AN AECOM- ENSAF…</td><td class='piid'>JM13</td><td>Department of Defense (DOD)</td><td>DRILLING SERVICEES</td><td class='date'>—</td><td class='money'>$172,272</td></tr>
+</tbody></table>
+</section>
+</div></body></html>

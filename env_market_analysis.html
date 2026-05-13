@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Federal Environmental Contracting Market — FY26 Contraction Analysis</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 14px; line-height: 1.5;
+  color: #1a1a1a; background: #f6f7f9;
+  margin: 0; padding: 24px 16px 64px;
+}
+.container { max-width: 1100px; margin: 0 auto; }
+header { margin-bottom: 28px; }
+h1 { margin: 0 0 6px 0; font-size: 28px; letter-spacing: -0.01em; line-height: 1.2; }
+.subtitle { color: #444; font-size: 16px; }
+.meta { color: #666; font-size: 12px; margin-top: 6px; }
+section {
+  background: white; border: 1px solid #e3e6ea; border-radius: 6px;
+  padding: 20px 24px; margin-bottom: 18px; page-break-inside: avoid;
+}
+h2 {
+  margin: 0 0 14px 0; font-size: 20px;
+  border-bottom: 1px solid #e3e6ea; padding-bottom: 8px;
+  color: #14171a;
+}
+h3 { margin: 18px 0 8px 0; font-size: 15px; color: #333; font-weight: 600; }
+p { margin: 8px 0; }
+p.note { color: #555; font-size: 12.5px; margin: 4px 0 12px 0; }
+strong { color: #14171a; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0; }
+th, td {
+  text-align: left; padding: 7px 10px;
+  border-bottom: 1px solid #eef1f4; vertical-align: top;
+}
+thead th {
+  background: #f0f3f7; font-weight: 600; color: #2a2f36;
+  border-bottom: 1px solid #d8dde3; white-space: nowrap;
+}
+tbody tr:hover { background: #fafbfc; }
+td.money { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.num   { text-align: right; font-variant-numeric: tabular-nums; }
+td.pct   { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.date  { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.piid  { font-family: ui-monospace, "SF Mono", Consolas, monospace; white-space: nowrap; font-size: 12.5px; }
+td.delta-down { color: #c0392b; font-weight: 600; }
+td.delta-up   { color: #0a7f1f; font-weight: 600; }
+
+.summary-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 10px; margin-bottom: 14px;
+}
+.stat {
+  background: #f0f3f7; padding: 12px 14px;
+  border-radius: 5px; border: 1px solid #e3e6ea;
+}
+.stat-label { color: #555; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+.stat-value { font-size: 20px; font-weight: 700; margin-top: 4px; color: #14171a; line-height: 1.2; }
+.stat-sub { font-size: 11.5px; color: #666; margin-top: 4px; }
+
+.callout {
+  background: #fdfaf2; border-left: 3px solid #b07f1a;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+.callout-blue {
+  background: #f4f7fc; border-left: 3px solid #4070d6;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+.callout-red {
+  background: #fbf3f3; border-left: 3px solid #c0392b;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+.callout-green {
+  background: #f3f9f4; border-left: 3px solid #0a7f1f;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+
+.bar-cell { width: 220px; vertical-align: middle; }
+.bar-track {
+  background: #eef1f4; border-radius: 3px; height: 14px;
+  position: relative; overflow: hidden;
+}
+.bar-fill {
+  height: 100%; background: linear-gradient(90deg, #4070d6, #5b8be0); border-radius: 3px;
+}
+.bar-fill-red { background: linear-gradient(90deg, #c0392b, #d65a4a); }
+.bar-fill-green { background: linear-gradient(90deg, #0a7f1f, #28a745); }
+
+.ref { font-size: 11px; vertical-align: super; color: #4070d6; text-decoration: none; }
+.ref:hover { text-decoration: underline; }
+.references ol { padding-left: 20px; }
+.references li { margin: 6px 0; font-size: 12.5px; color: #444; }
+.references a { color: #1f5cd6; text-decoration: none; word-break: break-word; }
+.references a:hover { text-decoration: underline; }
+
+.tag {
+  display: inline-block; padding: 1px 7px; border-radius: 10px;
+  font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.tag-confirmed { background: #e0f0e3; color: #0a7f1f; }
+.tag-refuted   { background: #fbe5e2; color: #c0392b; }
+.tag-refined   { background: #fdf2e0; color: #b07f1a; }
+.tag-open      { background: #e8eef9; color: #4070d6; }
+
+@media print {
+  body { background: white; padding: 0; font-size: 12px; }
+  section { border: 1px solid #ccc; box-shadow: none; page-break-inside: avoid; margin-bottom: 12px; }
+  .container { max-width: 100%; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; }
+  .summary-grid { gap: 6px; }
+  .stat { padding: 8px 10px; }
+  .stat-value { font-size: 16px; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  a { color: #1a1a1a; text-decoration: none; }
+}
+
+@media (max-width: 750px) {
+  .summary-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>Federal Environmental Contracting Market — FY26 Contraction Analysis</h1>
+  <div class="subtitle">Why FY26 is running 85% below FY24 trajectory across remediation and environmental consulting</div>
+  <div class="meta">As of 2026-05-11 · Scope: NAICS 562910 (Remediation Services) + 541620 (Environmental Consulting Services) · Source: USAspending.gov via Microsoft Fabric extraction</div>
+</header>
+
+<!-- ============================================================ -->
+<!-- EXECUTIVE SUMMARY                                            -->
+<!-- ============================================================ -->
+<section>
+  <h2>Executive Summary</h2>
+
+  <div class="summary-grid">
+    <div class="stat">
+      <div class="stat-label">DOE EM Forward Book</div>
+      <div class="stat-value">$22 bn</div>
+      <div class="stat-sub">committed cleanup work through CY2031</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">FY26 YTD (7 months)</div>
+      <div class="stat-value">$1.36 bn</div>
+      <div class="stat-sub">new task orders + direct awards · 923 awards</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">FY25 → FY26 YoY</div>
+      <div class="stat-value">−80%</div>
+      <div class="stat-sub">$6.73 bn → $1.36 bn</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">FY26 Oct–Apr vs Pre-IIJA</div>
+      <div class="stat-value">−47%</div>
+      <div class="stat-sub">below FY22 same-period baseline</div>
+    </div>
+  </div>
+
+  <p class="note">
+    All dollar totals in this analysis are <strong>new task orders + direct awards only</strong>. IDV (indefinite-delivery vehicle) ceilings — capacity established when a vehicle is set up, often a multi-award pool — are excluded from $ totals because they are not additive across awardees and the government rarely obligates to total ceiling. Active vehicle capacity is reported separately in Section 5 as reference context.
+  </p>
+
+  <p>
+    Federal environmental contracting in the two anchor NAICS codes (562910 Remediation Services + 541620 Environmental Consulting) is in a real and broad contraction in FY26 — not a timing artifact. The action-date and period-of-performance-start views of FY26 agree to within 3 percent on both dollars and counts, ruling out a "delayed performance start" hypothesis.
+  </p>
+
+  <p>
+    Three confluent structural drivers explain almost all of the contraction:
+  </p>
+
+  <ol>
+    <li><strong>Driver 1 — DOE Environmental Management bolus passed (47% of FY25→FY26 contraction).</strong> DOE task-order obligations peaked in FY23 at $10.6 bn (AWARD-only — when mega-task-orders against existing IDIQs like Savannah River and Idaho ICP were signed). Those obligations are locked in for 5–10-year execution through ~2031; DOE has nothing comparable left to sign. FY25 $3.09 bn → FY26 YTD $0.55 bn = −82%.</li>
+    <li><strong>Driver 2 — EPA step-down following January 2025 administration transition (13% of FY25→FY26 contraction).</strong> Monthly run rate halved twice (AWARD-only): $169 M/mo pre-inauguration → $76 M/mo post-inauguration → $51 M/mo FY26 YTD. Consistent with documented DOGE / EJ-DEI-targeted cancellations.<sup><a class="ref" href="#ref-doge-epa">1</a></sup> FY25 $1.04 bn → FY26 YTD $0.35 bn = −66%.</li>
+    <li><strong>Driver 3 — DoD-wide environmental restoration contraction at FY26 boundary (32% of FY25→FY26 contraction).</strong> Broader than the USACE pause alone. Army (overwhelmingly USACE Districts) dropped 92% ($1,638 M → $138 M; the October 17, 2025 OMB pause on $11 bn in USACE civil works<sup><a class="ref" href="#ref-vought-cbs">2</a></sup> is the largest piece). Air Force dropped 88% ($137 M → $17 M) with PFAS investigations effectively paused at the FA8903 environmental services hub. Navy dropped 91% ($139 M → $13 M) with only strategic-program-adjacent and statutory work continuing. The cross-service pattern — discretionary environmental restoration throttled, statutory and strategic work preserved — points to a broader policy mechanism than the USACE pause alone.</li>
+  </ol>
+
+  <p>
+    Two hypotheses we tested and <strong>refuted</strong>: (a) FY26 awards are not being delayed in performance start (median action → PoP-start delay is 0 days across all FYs in scope); (b) the April 2026 FAR Overhaul mandate is not visibly suppressing cost-type contracts in environmental NAICS (cost-type share of dollars is stable at ~51%).
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<!-- THE PATTERN                                                  -->
+<!-- ============================================================ -->
+<section>
+  <h2>1. The Pattern: FY-by-FY Trajectory</h2>
+
+  <h3>Headline trajectory (new awards by signing FY)</h3>
+  <p>
+    Trend in <strong>new task orders and direct awards</strong> — IDV ceilings excluded per methodology. FY signed is approximated by each award's earliest action_date; see Section 2 caveat for the FY22 baseline-inflation note.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>FY (signed)</th>
+        <th class="num">$bn (new TOs + direct awards)</th>
+        <th class="num">PoP-start view (cross-check)</th>
+        <th class="num">New awards (count)</th>
+        <th class="bar-cell">$ relative to FY23 peak</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>FY22</td><td class="money">8.45</td><td class="money">5.82</td><td class="num">9,589</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 55%;"></div></div></td></tr>
+      <tr><td>FY23 (peak)</td><td class="money"><strong>15.45</strong></td><td class="money">5.88</td><td class="num">5,736</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div></td></tr>
+      <tr><td>FY24</td><td class="money">7.13</td><td class="money">15.62</td><td class="num">4,930</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 46%;"></div></div></td></tr>
+      <tr><td>FY25</td><td class="money">6.73</td><td class="money">7.77</td><td class="num">3,928</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 44%;"></div></div></td></tr>
+      <tr><td><strong>FY26 YTD</strong></td><td class="money"><strong>1.36</strong></td><td class="money">1.39</td><td class="num"><strong>923</strong></td><td class="bar-cell"><div class="bar-track"><div class="bar-fill bar-fill-red" style="width: 9%;"></div></div></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout-blue">
+    <strong>Re-framing FY24:</strong> The apparent FY24 "spike" in the PoP-start view was a timing artifact. By PoP-start, FY24 shows $15.62 bn in AWARD activity. By action-date — i.e., when contracts were actually signed — the true signing peak was <strong>FY23 at $15.45 bn</strong>. Late-FY23 mega-task-orders against existing DOE IDIQs (Savannah River, Idaho ICP) were assigned PoP-start dates in October 2023 and after, which placed them in FY24 by PoP-start convention. The signings happened in FY23.
+  </div>
+
+  <h3>Same-period comparison: Oct–Apr cumulative across FYs</h3>
+  <p>
+    Controls for the partial-year nature of FY26 (the 7 months October 2025 through April 2026 elapsed at the time of this analysis):
+  </p>
+
+  <table>
+    <thead>
+      <tr><th>FY (Oct–Apr only)</th><th class="num">AWARD-only PoP-start $bn</th><th class="num">Award count</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FY22</td><td class="money">2.58</td><td class="num">3,907</td></tr>
+      <tr><td>FY23</td><td class="money">1.91</td><td class="num">3,412</td></tr>
+      <tr><td>FY24</td><td class="money">14.23</td><td class="num">3,203</td></tr>
+      <tr><td>FY25</td><td class="money">4.07</td><td class="num">2,164</td></tr>
+      <tr><td><strong>FY26</strong></td><td class="money"><strong>1.63</strong></td><td class="num"><strong>1,101</strong></td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    FY26 Oct–Apr is lower than the pre-IIJA same-period baseline (FY22, FY23). This rules out any cyclical / seasonal explanation: FY26 is materially below historical baseline at this point in the year, not just below the FY24 outlier.
+  </p>
+
+  <h3>Award-class decomposition (FY25 → FY26)</h3>
+
+  <table>
+    <thead>
+      <tr><th>Award Class</th><th class="num">FY25 $bn</th><th class="num">FY26 YTD $bn</th><th class="pct">$ % change</th><th class="num">FY25 count</th><th class="num">FY26 count</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>New Task Orders (against existing IDIQs)</td><td class="money">5.80</td><td class="money">1.28</td><td class="pct delta-down">−78%</td><td class="num">3,058</td><td class="num">710</td></tr>
+      <tr><td>New Direct Awards (standalone)</td><td class="money">0.92</td><td class="money">0.08</td><td class="pct delta-down">−91%</td><td class="num">870</td><td class="num">213</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    Both new-award classes are down 78%+ in FY26 YTD. The contraction is broad, not concentrated in one type. Separately, new IDIQ-vehicle establishment also fell sharply: 360 new IDVs FY25 → 85 FY26 YTD (count, not value — see methodology). Active vehicle capacity inventoried in Section 6.
+  </p>
+
+  <h3>Contraction decomposition by agency (FY25 → FY26 YTD)</h3>
+  <p>
+    Where the $5.37 bn AWARD-only contraction comes from. This is the empirical basis for the three-driver ranking used in Sections 2, 3, and 4.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Sub-agency</th><th class="num">FY25 $M</th><th class="num">FY26 YTD $M</th><th class="num">Drop $M</th><th class="pct">% of total drop</th><th>Driver bucket</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Department of Energy</td><td class="money">3,094</td><td class="money">548</td><td class="money">2,547</td><td class="pct"><strong>47%</strong></td><td>Driver 1</td></tr>
+      <tr><td>Department of the Army (incl. USACE Districts)</td><td class="money">1,638</td><td class="money">138</td><td class="money">1,500</td><td class="pct"><strong>28%</strong></td><td>Driver 3 (DoD)</td></tr>
+      <tr><td>Environmental Protection Agency</td><td class="money">1,040</td><td class="money">349</td><td class="money">691</td><td class="pct"><strong>13%</strong></td><td>Driver 2</td></tr>
+      <tr><td>Department of the Navy</td><td class="money">139</td><td class="money">13</td><td class="money">127</td><td class="pct">2%</td><td>Driver 3 (DoD)</td></tr>
+      <tr><td>Department of the Air Force</td><td class="money">137</td><td class="money">17</td><td class="money">121</td><td class="pct">2%</td><td>Driver 3 (DoD)</td></tr>
+      <tr><td>All other agencies (combined)</td><td class="money">679</td><td class="money">295</td><td class="money">384</td><td class="pct">7%</td><td>—</td></tr>
+      <tr><td><strong>Total</strong></td><td class="money"><strong>6,727</strong></td><td class="money"><strong>1,359</strong></td><td class="money"><strong>5,369</strong></td><td class="pct"><strong>100%</strong></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    Driver 1 (DOE) + Driver 2 (EPA) + Driver 3 (DoD: Army + Navy + Air Force) explain <strong>92% of the FY25 → FY26 contraction</strong>. Within Driver 3, the Army contribution is 86% of DoD; USACE Engineer Districts alone account for $1,373 M of the $1,500 M Army drop — see Section 4 for the per-service narrative.
+  </p>
+
+  <h3>Set-aside distribution of the environmental contracting market</h3>
+  <p>
+    A separate lens on the same FY25 → FY26 contraction: how the environmental contracting market distributes across small-business and socioeconomic set-aside categories. Two practical takeaways from the data — <strong>small-business set-asides are a significant ~20–25% slice of $ historically, while 8(a) set-asides (sole-source plus competed) are a smaller but persistent ~5–14% slice.</strong>
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Set-aside bucket</th>
+        <th class="num">FY22 $M</th>
+        <th class="num">FY23 $M</th>
+        <th class="num">FY24 $M</th>
+        <th class="num">FY25 $M</th>
+        <th class="num">FY26 YTD $M</th>
+        <th class="pct">FY26 % share</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>No Set-Aside (full &amp; open / not competed)</td><td class="money">5,642</td><td class="money">12,626</td><td class="money">4,467</td><td class="money">4,511</td><td class="money">886</td><td class="pct">65.2%</td></tr>
+      <tr><td><strong>Small Business Set-Aside (total + partial)</strong></td><td class="money">1,964</td><td class="money">1,913</td><td class="money">1,448</td><td class="money">1,344</td><td class="money">346</td><td class="pct"><strong>25.5%</strong></td></tr>
+      <tr><td>8(a) Sole Source</td><td class="money">545</td><td class="money">667</td><td class="money">821</td><td class="money">668</td><td class="money">87</td><td class="pct">6.4%</td></tr>
+      <tr><td>8(a) Competed</td><td class="money">163</td><td class="money">133</td><td class="money">170</td><td class="money">84</td><td class="money">13</td><td class="pct">0.9%</td></tr>
+      <tr><td>SDVOSB</td><td class="money">52</td><td class="money">35</td><td class="money">60</td><td class="money">59</td><td class="money">20</td><td class="pct">1.4%</td></tr>
+      <tr><td>WOSB (incl. EDWOSB)</td><td class="money">45</td><td class="money">42</td><td class="money">46</td><td class="money">54</td><td class="money">5</td><td class="pct">0.4%</td></tr>
+      <tr><td>HUBZone</td><td class="money">22</td><td class="money">12</td><td class="money">107</td><td class="money">1</td><td class="money">0</td><td class="pct">~0%</td></tr>
+      <tr><td>Indian/Tribal</td><td class="money">12</td><td class="money">25</td><td class="money">9</td><td class="money">5</td><td class="money">2</td><td class="pct">0.1%</td></tr>
+    </tbody>
+  </table>
+  <p class="note">
+    Action-date FY (when contract was signed). FY23 "No Set-Aside" of $12.6 bn is inflated by the FY23 DOE mega-task-order signing peak (Savannah River + Idaho ICP, signed full-and-open against established mega-IDIQs). The FY24 jump in HUBZone ($107 M) is a single multi-award vehicle establishment that didn't recur.
+  </p>
+
+  <p><strong>Historical share trend — % of $ by FY (key buckets only):</strong></p>
+  <table>
+    <thead>
+      <tr><th>Bucket</th><th class="num">FY22 %</th><th class="num">FY23 %</th><th class="num">FY24 %</th><th class="num">FY25 %</th><th class="num">FY26 YTD %</th><th class="pct">FY26 vs avg</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>No Set-Aside (full &amp; open)</td><td class="num">66.8</td><td class="num">81.7</td><td class="num">62.7</td><td class="num">67.1</td><td class="num">65.2</td><td class="pct">stable</td></tr>
+      <tr><td>Small Business Set-Aside</td><td class="num">23.3</td><td class="num">12.4</td><td class="num">20.3</td><td class="num">20.0</td><td class="num"><strong>25.5</strong></td><td class="pct delta-up">+5.5 pp</td></tr>
+      <tr><td>8(a) Sole Source</td><td class="num">6.5</td><td class="num">4.3</td><td class="num">11.5</td><td class="num">9.9</td><td class="num"><strong>6.4</strong></td><td class="pct delta-down">−3.5 pp</td></tr>
+      <tr><td>8(a) Competed</td><td class="num">1.9</td><td class="num">0.9</td><td class="num">2.4</td><td class="num">1.3</td><td class="num">0.9</td><td class="pct delta-down">−0.4 pp</td></tr>
+      <tr><td>SDVOSB</td><td class="num">0.6</td><td class="num">0.2</td><td class="num">0.8</td><td class="num">0.9</td><td class="num">1.4</td><td class="pct delta-up">+0.5 pp</td></tr>
+      <tr><td>WOSB</td><td class="num">0.5</td><td class="num">0.3</td><td class="num">0.6</td><td class="num">0.8</td><td class="num">0.4</td><td class="pct delta-down">−0.4 pp</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout-blue">
+    <strong>FY26 relative-share shifts to watch:</strong>
+    <ul>
+      <li><strong>Small Business Set-Aside relative share rose to 25.5%</strong> from 20% historical average — even as absolute $ collapsed 74% ($1,344M → $346M). The new vehicles being competed in FY26 are tilted toward small-business set-asides where competitive structures already exist. The Kansas City Small-Business PRAC MATOC (Section 6) is the textbook example of new capacity establishment flowing into this category.</li>
+      <li><strong>8(a) Sole Source relative share fell to 6.4%</strong> from ~10% recent baseline — a sharper relative contraction than the overall market. Consistent with administration policy direction de-emphasizing 8(a) sole-source contracting under broader DOGE / set-aside review. Note: 8(a) firms can still win under "No Set-Aside" full and open, so this isolates the set-aside <em>categorization</em>, not total 8(a)-firm participation.</li>
+      <li><strong>HUBZone effectively at zero in FY26</strong> — was $107M in FY24, dropped to ~$1M in FY25 and ~$0 in FY26. The collapse pre-dates FY26 by a year.</li>
+    </ul>
+  </div>
+
+  <p class="note">
+    Set-aside categorization is the contract-level <code>type_of_set_aside</code> field from USAspending. The "Small Business Set-Aside" bucket here combines "SMALL BUSINESS SET ASIDE - TOTAL" and "SMALL BUSINESS SET ASIDE - PARTIAL". 8(a) Sole Source captures awards designated for the SBA 8(a) Business Development program sole-source authority; 8(a) Competed captures competitive 8(a) awards. The 562910 (Remediation) NAICS has higher small-business share than 541620 (Environmental Consulting); both follow the same FY26 directional pattern.
+  </p>
+
+  <h3>8(a) Sole Source — year-by-year trajectory</h3>
+  <p>
+    The 8(a) Sole Source bucket is the largest single 8(a) sub-category in environmental contracting. Manual review of the FY26 recipients (verified against an independent Power BI view) indicates that nearly all of the 8(a) sole-source awards in NAICS 562910 + 541620 are going to <strong>tribally-owned firms</strong> (Alaska Native Corporations, Native Hawaiian Organizations, and American-Indian-Tribe-owned entities). The non-tribal 8(a)-firm share appears to be a small minority of this bucket.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>FY (signed)</th>
+        <th class="num">$ M (new contracts)</th>
+        <th class="num">New awards (count)</th>
+        <th class="pct">YoY $ change</th>
+        <th class="bar-cell">$ relative to FY24 peak</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>FY22</td><td class="money">545</td><td class="num">1,150</td><td class="pct">—</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 66%;"></div></div></td></tr>
+      <tr><td>FY23</td><td class="money">667</td><td class="num">654</td><td class="pct delta-up">+22%</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 81%;"></div></div></td></tr>
+      <tr><td>FY24 (peak)</td><td class="money"><strong>821</strong></td><td class="num">547</td><td class="pct delta-up">+23%</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div></td></tr>
+      <tr><td>FY25</td><td class="money">668</td><td class="num">451</td><td class="pct delta-down">−19%</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 81%;"></div></div></td></tr>
+      <tr><td><strong>FY26 YTD (7 mo)</strong></td><td class="money"><strong>87</strong></td><td class="num"><strong>29</strong></td><td class="pct delta-down"><strong>−87% YTD vs FY25 full yr<br>(−78% annualized)</strong></td><td class="bar-cell"><div class="bar-track"><div class="bar-fill bar-fill-red" style="width: 11%;"></div></div></td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>FY26 YTD by NAICS (AWARD-only, new contracts):</strong></p>
+  <table>
+    <thead>
+      <tr><th>NAICS</th><th class="num">FY26 YTD $ M</th><th class="num">New awards</th><th class="pct">% of FY26 8(a) sole source $</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>562910 — Remediation Services</td><td class="money">82.4</td><td class="num">20</td><td class="pct">95%</td></tr>
+      <tr><td>541620 — Environmental Consulting Services</td><td class="money">4.7</td><td class="num">9</td><td class="pct">5%</td></tr>
+      <tr><td><strong>Total</strong></td><td class="money"><strong>87.1</strong></td><td class="num"><strong>29</strong></td><td class="pct"><strong>100%</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Key finding for tribal-owned firm strategy.</strong> 8(a) Sole Source awards in environmental NAICS are the dominant path for tribally-owned firms to win this work — and that channel has contracted dramatically in FY26. FY26 YTD at $87 M (7 months in) annualizes to ~$149 M for the full year — roughly 20% of the FY23–FY25 range of $667–821 M, or a ~78% decline on annualized pace (−87% if you compare FY26 YTD raw $ vs FY25 full-year $). For tribally-owned firms in NAICS 562910 / 541620 specifically, this is the addressable 8(a) sole-source market sizing; the broader environmental contraction (Drivers 1–3 above) is the macro context. Note: 95% of the FY26 YTD 8(a) sole-source dollars are in 562910 (Remediation) — Environmental Consulting (541620) at $4.7 M is essentially zero.
+  </div>
+
+  <p class="note">
+    Tribal-vs-non-tribal composition observation is preliminary: a name-based heuristic in our current extraction significantly understates tribal share (it misses ANC subsidiaries with non-obvious corporate names, e.g., Paragon Professional Services, Dawson Solutions, and a number of similar entities). The authoritative tribal flag columns (<code>all_tribal</code>, <code>alaskan_native_corporation_owned_firm</code>, <code>native_hawaiian_organization_owned_firm</code>, <code>tribally_owned_firm</code>) have been added to the next iteration of the Fabric extraction script; specific tribal-vs-non-tribal $ split will be substituted into this section after the re-run. The user's independent Power BI review confirms the "nearly all tribally-owned" observation directionally.
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<!-- DRIVER 1: DOE                                                -->
+<!-- ============================================================ -->
+<section>
+  <h2>2. Driver 1 — DOE Environmental Management Bolus Passed <span class="tag tag-confirmed">Confirmed</span></h2>
+
+  <p>
+    Department of Energy Environmental Management front-loaded the bulk of its decade-of-work obligations between FY22 and FY24. By AWARD-only measure (new task orders + direct awards, IDV ceilings excluded), the actual signing peak was <strong>FY23 at $10.60 bn</strong> — when mega-task-orders against existing DOE IDIQs (Savannah River, Idaho ICP) were signed. Those obligations are locked in for 5–10-year execution through ~2031; DOE has nothing comparable left to obligate.
+  </p>
+
+  <h3>DOE action-date trajectory (AWARD-only)</h3>
+  <table>
+    <thead><tr><th>FY (signed)</th><th class="num">DOE $bn (new TOs + direct)</th><th class="num">DOE Awards</th><th class="pct">YoY change</th></tr></thead>
+    <tbody>
+      <tr><td>FY22</td><td class="money">3.66</td><td class="num">~280</td><td class="pct">—</td></tr>
+      <tr><td>FY23 (signing peak)</td><td class="money"><strong>10.60</strong></td><td class="num">~110</td><td class="pct delta-up">+190%</td></tr>
+      <tr><td>FY24</td><td class="money">1.91</td><td class="num">~95</td><td class="pct delta-down">−82%</td></tr>
+      <tr><td>FY25</td><td class="money">3.09</td><td class="num">~70</td><td class="pct delta-up">+62%</td></tr>
+      <tr><td><strong>FY26 YTD</strong></td><td class="money"><strong>0.55</strong></td><td class="num"><strong>18</strong></td><td class="pct delta-down"><strong>−82%</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="note">
+    The earlier IDV-inclusive view showed FY24 DOE at $30 bn — but most of that was new IDV ceiling establishment, not flowing task-order work. By AWARD-only measure, FY24 was a relative low year ($1.91 bn) sandwiched between the FY23 signing peak ($10.60 bn) and FY25 mid-recovery ($3.09 bn). FY26's $0.55 bn is the actual collapse.
+  </p>
+
+  <h3>The DOE forward book</h3>
+  <p>
+    192 active DOE Environmental Management contracts representing <strong>$22.07 bn in remaining obligated value</strong> are still in performance as of May 2026. Most of that value rolls off in calendar 2031:
+  </p>
+
+  <table>
+    <thead><tr><th>Calendar Year</th><th class="num">$ Rolling Off</th><th class="bar-cell">Share</th></tr></thead>
+    <tbody>
+      <tr><td>2026</td><td class="money">$382 M</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 3%;"></div></div></td></tr>
+      <tr><td>2027</td><td class="money">$2.56 bn</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 19%;"></div></div></td></tr>
+      <tr><td>2028</td><td class="money">$643 M</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 5%;"></div></div></td></tr>
+      <tr><td>2029</td><td class="money">$69 M</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 1%;"></div></div></td></tr>
+      <tr><td>2030</td><td class="money">$1.02 bn</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 8%;"></div></div></td></tr>
+      <tr><td><strong>2031</strong></td><td class="money"><strong>$13.49 bn</strong></td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div></td></tr>
+      <tr><td>2032</td><td class="money">$3.25 bn</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 24%;"></div></div></td></tr>
+      <tr><td>2034</td><td class="money">$631 M</td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width: 5%;"></div></div></td></tr>
+    </tbody>
+  </table>
+
+  <h3>The mega-task-orders that drove FY22–FY24</h3>
+  <p>
+    Four DOE Environmental Management task orders signed in FY22–FY24 totaled $11.4 bn — by themselves, more than half of the FY24 headline:
+  </p>
+
+  <table>
+    <thead><tr><th class="num">Value</th><th>Contract</th><th>Awardee</th><th>PoP End</th></tr></thead>
+    <tbody>
+      <tr><td class="money">$7.39 bn</td><td class="piid">89303723FEM400292</td><td>Savannah River Mission Completion (TO-6, Liquid Waste Ops)</td><td class="date">2031-10-26</td></tr>
+      <tr><td class="money">$2.38 bn</td><td class="piid">89304223FEM400000</td><td>Idaho Environmental Coalition (ICP Ten-Year Plan)</td><td class="date">2031-09-30</td></tr>
+      <tr><td class="money">$1.03 bn</td><td class="piid">89303723FEM400293</td><td>Savannah River Mission Completion (TO-7, Tank &amp; Ancillary)</td><td class="date">2031-10-26</td></tr>
+      <tr><td class="money">$631 M</td><td class="piid">89303324FEM400420</td><td>Aptim Federal Services (NY Naval Reactors Deactivation)</td><td class="date">2034-06-26</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    Only 14 new DOE awards landed in FY26 YTD totaling $574 M — and the largest of those ($389 M for West Valley Cleanup Alliance, January 2026) is itself a task order under a previously-established multi-year cleanup IDIQ. The DOE EM pipeline is now in execution mode, not award mode, for the rest of the decade.
+  </p>
+
+  <div class="callout-blue">
+    <strong>Interpretation.</strong> The DOE bolus mechanically explains most of the headline FY24 → FY26 contraction. This driver is structural and predictable, not policy-driven: even if FY26 policy were identical to FY24's, DOE Environmental Management would still post a steep decline simply because its decade-of-work obligations are already locked in.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- DRIVER 2: EPA / TRUMP 2.0                                    -->
+<!-- ============================================================ -->
+<section>
+  <h2>3. Driver 2 — EPA Step-Down Following January 2025 Administration Transition <span class="tag tag-confirmed">Confirmed</span></h2>
+
+  <p>
+    EPA environmental obligations have been halved twice in 16 months: once at the January 20, 2025 administration transition, and again at the FY26 boundary. The pattern aligns cleanly with documented policy actions targeting environmental-justice / DEI-coded scopes and DOGE-implemented contract reviews.<sup><a class="ref" href="#ref-doge-epa">1</a></sup>
+  </p>
+
+  <h3>EPA monthly obligation pattern, by period (AWARD-only)</h3>
+  <table>
+    <thead>
+      <tr><th>Window</th><th class="num">$ / month avg</th><th class="num">Step change</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>CY2023 (Biden full year)</td><td class="money">$114 M</td><td class="num">baseline</td></tr>
+      <tr><td>CY2024 (Biden full year)</td><td class="money">$126 M</td><td class="num">+11%</td></tr>
+      <tr><td>Pre-inauguration: 2024-07 – 2025-01</td><td class="money">$169 M</td><td class="num">peak</td></tr>
+      <tr><td>Post-inauguration: 2025-02 – 2025-09</td><td class="money">$76 M</td><td class="pct delta-down">−55% vs pre-inaug</td></tr>
+      <tr><td><strong>FY26 YTD: 2025-10 – 2026-04</strong></td><td class="money"><strong>$51 M</strong></td><td class="pct delta-down"><strong>−33% vs post-inaug</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="note">
+    Numbers are AWARD-only (new task orders + direct awards) by PoP-start month. The pre-inauguration window was inflated by the September 2024 end-of-FY spike ($582 M) and the January 2025 last-Biden-month spike ($292 M); steady-state Biden-era was closer to $90–110 M/mo. The step-down to $76 M/mo post-inauguration and then $51 M/mo at FY26 boundary represents a real and persistent halving of the run rate.
+  </p>
+
+  <p class="note">
+    EPA's monthly run rate dropped 58% at the administration transition and another 32% at FY26 start. The step-down is highly visible in monthly data and consistent across both dollars and award counts.
+  </p>
+
+  <h3>The known policy mechanisms</h3>
+  <p>
+    The January 20, 2025 Executive Order "Ending Radical and Wasteful Government DEI Programs and Preferencing"<sup><a class="ref" href="#ref-eo-dei">4</a></sup> directed termination of equity- and environmental-justice-related grants and contracts. Subsequent DOGE / EPA Administrator announcements in February and March 2025 cancelled hundreds of EPA grants and contracts.<sup><a class="ref" href="#ref-doge-epa">1</a></sup> DOGE-required sign-off on EPA expenditures above $50,000 created additional administrative friction beyond outright cancellations.
+  </p>
+
+  <p>
+    The companion "Unleashing American Energy" EO + OMB M-25-13 (January 27, 2025) initially paused IRA/IIJA "green new deal" obligations.<sup><a class="ref" href="#ref-omb-m25-13">5</a></sup> The pause was rescinded January 29, but the review process that replaced it continued to slow obligation velocity in affected scopes.
+  </p>
+
+  <h3>EPA FY22 reference context — a different kind of "spike"</h3>
+  <p>
+    For comparison: EPA's apparent FY22 peak ($26.98 bn by action-date) was 95% IDV ceiling, not flowing work. Four parallel multi-award IDIQ vehicles known as <em>EARTH</em> (Environmental, Analytical, Research, Technical, and Hybrid Support Services), at $5.776 bn ceiling each, were established July 1, 2022. Real EPA task-order spending in FY22 was only $1.25 bn. The IDIQ pools remain active through 2027 but are increasingly underutilized.
+  </p>
+
+  <div class="callout-blue">
+    <strong>Interpretation.</strong> The EPA step-down is the cleanest single signal of policy-driven contraction in this dataset. It is timed precisely to documented events (inauguration, EOs, DOGE memos), affects both dollars and counts, and is broad across EPA programs rather than concentrated in any one scope. The EARTH IDIQs from 2022 are a separate phenomenon — capacity that may or may not be drawn down in the new policy environment.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- DRIVER 3: DOD-WIDE ENVIRONMENTAL CONTRACTION                  -->
+<!-- ============================================================ -->
+<section>
+  <h2>4. Driver 3 — DoD-Wide Environmental Restoration Contraction at FY26 Boundary <span class="tag tag-confirmed">Confirmed</span> <span class="tag tag-refined">Refined</span></h2>
+
+  <p>
+    The Department of Defense's environmental contraction is broader than the USACE pause alone. Across the three services, AWARD-only environmental obligations dropped from $1.91 bn (FY25) to $0.17 bn (FY26 YTD) — a 91% collapse. The October 17, 2025 OMB pause<sup><a class="ref" href="#ref-vought-cbs">2</a></sup> on $11 bn in USACE civil works explains the largest piece (Army), but Air Force and Navy environmental work also contracted by 88–91% at the same FY26 boundary, with a consistent cross-service pattern: <strong>discretionary environmental restoration scopes throttled, statutory and strategic-program-adjacent work preserved.</strong>
+  </p>
+
+  <h3>DoD service-level breakdown (AWARD-only)</h3>
+  <table>
+    <thead>
+      <tr><th>Service</th><th class="num">FY24 $M</th><th class="num">FY25 $M</th><th class="num">FY26 YTD $M</th><th class="pct">FY25 → FY26</th><th class="pct">Share of DoD drop</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Department of the Army (overwhelmingly USACE Districts)</td><td class="money">2,068</td><td class="money">1,638</td><td class="money">138</td><td class="pct delta-down">−92%</td><td class="pct">86%</td></tr>
+      <tr><td>Department of the Air Force</td><td class="money">158</td><td class="money">137</td><td class="money">17</td><td class="pct delta-down">−88%</td><td class="pct">7%</td></tr>
+      <tr><td>Department of the Navy</td><td class="money">199</td><td class="money">139</td><td class="money">13</td><td class="pct delta-down">−91%</td><td class="pct">7%</td></tr>
+      <tr><td><strong>DoD total</strong></td><td class="money"><strong>2,425</strong></td><td class="money"><strong>1,914</strong></td><td class="money"><strong>168</strong></td><td class="pct delta-down"><strong>−91%</strong></td><td class="pct"><strong>100%</strong></td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    Army contribution is overwhelmingly USACE Engineer Districts: by office-name classification (offices containing "ENDIST" or "ENG SPT CTR"), <strong>USACE Districts accounted for $1,373 M of the $1,500 M Army drop — 92% of Army, 79% of DoD</strong>. Non-USACE Army (MICC, ACC, USPFO, Army Depots) contributed only $127 M of the drop. Caveat: this is a heuristic on office name; USAspending does not carry a formal USACE flag at the sub-agency level.
+  </p>
+
+  <h3>Sub-driver 3a — USACE Pause and District-Level Cliff</h3>
+  <p>
+    On Friday October 17, 2025, OMB Director Russell Vought announced that the Army Corps of Engineers would pause more than $11 billion in "lower-priority" civil works projects amid the government shutdown — and "consider them for cancellation."<sup><a class="ref" href="#ref-vought-cbs">2</a></sup><sup><a class="ref" href="#ref-vought-cnbc">6</a></sup> Cities named in Vought's announcement: New York, San Francisco, Boston, and Baltimore. The actual list of paused projects has never been publicly released; congressional aides reported "radio silence" two weeks later.<sup><a class="ref" href="#ref-rollcall">7</a></sup>
+  </p>
+
+  <p><strong>Army environmental obligations (AWARD-only monthly run rate):</strong></p>
+  <table>
+    <thead>
+      <tr><th>Window</th><th class="num">$ / month avg</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>CY2023 (Biden full year)</td><td class="money">~$95 M</td></tr>
+      <tr><td>CY2024 (Biden full year)</td><td class="money">~$130 M</td></tr>
+      <tr><td>Post-inauguration steady: 2025-02 – 2025-09</td><td class="money">~$135 M</td></tr>
+      <tr><td><strong>FY26 YTD: 2025-10 – 2026-04 (cliff)</strong></td><td class="money"><strong>~$20 M</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Important timing pattern.</strong> Unlike EPA, Army environmental obligations stayed flat through the eight months after the administration transition. The collapse happened at the FY26 boundary in October 2025, coinciding with the Vought pause announcement — not the inauguration.
+  </div>
+
+  <p><strong>Top USACE Engineer Districts by FY25 AWARD-only ceiling ($ millions):</strong></p>
+  <table>
+    <thead>
+      <tr><th>USACE Office</th><th class="num">FY24</th><th class="num">FY25</th><th class="num">FY26 YTD</th><th class="pct">FY25 → FY26</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>W072 ENDIST Buffalo</td><td class="money">17.1</td><td class="money">165.4</td><td class="money">0.0</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td>W075 ENDIST Los Angeles</td><td class="money">55.9</td><td class="money">144.8</td><td class="money">1.3</td><td class="pct delta-down">−99%</td></tr>
+      <tr><td>W071 ENDIST Omaha</td><td class="money">123.5</td><td class="money">134.4</td><td class="money">0.0</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td>W2V6 ENG SPT CTR Huntsville</td><td class="money">249.6</td><td class="money">133.3</td><td class="money">0.0</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td><strong>W071 ENDIST Kansas City</strong></td><td class="money">377.2</td><td class="money">98.9</td><td class="money">36.9</td><td class="pct delta-down">−63%</td></tr>
+      <tr><td>W075 ENDIST Albuquerque</td><td class="money">38.0</td><td class="money">82.3</td><td class="money">0.1</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td>W075 ENDIST Sacramento</td><td class="money">94.3</td><td class="money">77.2</td><td class="money">49.3</td><td class="pct delta-down">−36%</td></tr>
+      <tr><td>W2SN ENDIST Alaska</td><td class="money">33.5</td><td class="money">74.8</td><td class="money">0.2</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td><strong>W2SD ENDIST Baltimore</strong> <em>(named in pause)</em></td><td class="money">192.1</td><td class="money">72.8</td><td class="money">0.0</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td>W07V ENDIST St Louis</td><td class="money">36.3</td><td class="money">71.6</td><td class="money">0.0</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td>W074 ENDIST Savannah</td><td class="money">29.1</td><td class="money">69.9</td><td class="money">0.0</td><td class="pct delta-down">−100%</td></tr>
+      <tr><td>W074 ENDIST Mobile</td><td class="money">83.1</td><td class="money">64.1</td><td class="money">1.9</td><td class="pct delta-down">−97%</td></tr>
+      <tr><td>W072 ENDIST Louisville</td><td class="money">28.8</td><td class="money">54.0</td><td class="money">9.8</td><td class="pct delta-down">−82%</td></tr>
+      <tr><td>W2SD ENDIST Philadelphia</td><td class="money">2.6</td><td class="money">50.5</td><td class="money">2.9</td><td class="pct delta-down">−94%</td></tr>
+      <tr><td>W076 ENDIST Tulsa</td><td class="money">118.9</td><td class="money">44.1</td><td class="money">1.9</td><td class="pct delta-down">−96%</td></tr>
+      <tr><td>W071 ENDIST Seattle</td><td class="money">80.7</td><td class="money">35.2</td><td class="money">13.3</td><td class="pct delta-down">−62%</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    Baltimore was named in Vought's announcement and went to zero. Huntsville Engineering Support Center — the USACE Center of Expertise for hazardous, toxic, and radioactive waste programs — also went to zero. The contraction is broad: 12 of the 16 top districts dropped 94–100%, and the four partial exceptions (Kansas City −63%, Seattle −62%, Sacramento −36%, Louisville −82%) still contracted substantially. There is no district that grew in FY26 by actual new-award flow.
+  </p>
+
+  <h3>Sub-driver 3b — Air Force PFAS Investigation Program Effectively Paused</h3>
+  <p>
+    Air Force environmental obligations: $158M (FY24) → $137M (FY25) → <strong>$17M (FY26 YTD), −88%</strong>. The contraction is concentrated at a single office — <strong>FA8903, the 772nd Enterprise Sourcing Squadron Procurement (Air Force's environmental services contracting hub)</strong> — which drove $35M+ in FY25 PFAS investigation and remediation work and is at near-zero in FY26 YTD.
+  </p>
+
+  <p><strong>Top Air Force FY25 awards — what was being awarded:</strong></p>
+  <table>
+    <thead>
+      <tr><th class="num">FY25 $M</th><th>Office</th><th>Recipient</th><th>Work</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="money">13.9</td><td>FA8903 772 ESS PK</td><td>FPM Remediations</td><td>Performance-based environmental services</td></tr>
+      <tr><td class="money">9.4</td><td>FA8903 772 ESS PK</td><td>Aerostar SES</td><td><strong>PFAS Data Gap Investigation, Eielson AFB</strong></td></tr>
+      <tr><td class="money">9.3</td><td>FA8903 772 ESS PK</td><td>EQMS-BEM JV</td><td><strong>Phase I PFAS Remedial Investigation</strong></td></tr>
+      <tr><td class="money">8.5</td><td>FA8903 772 ESS PK</td><td>Arcadis</td><td><strong>IRAs supporting PFAS site removal from groundwater</strong></td></tr>
+      <tr><td class="money">6.9</td><td>FA8903 772 ESS PK</td><td>Aerostar SES</td><td><strong>CERCLA Remedial Investigation, K.I. Sawyer AFB</strong></td></tr>
+      <tr><td class="money">6.4</td><td>FA8903 772 ESS PK</td><td>Environmental Chemical</td><td><strong>Northeast BRAC task order</strong></td></tr>
+      <tr><td class="money">4.3</td><td>FA8903 772 ESS PK</td><td>WSP USA</td><td><strong>A-E Environmental Services for PFAS response</strong></td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Air Force FY26 YTD — what remains:</strong></p>
+  <table>
+    <thead>
+      <tr><th class="num">FY26 $M</th><th>Office</th><th>Recipient</th><th>Work</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="money">8.26</td><td>FA5641 764 ESS PK</td><td>AECOM International</td><td>Long-term env services Ramstein / Spangdahlem AB <strong>(overseas)</strong></td></tr>
+      <tr><td class="money">4.25</td><td>FA5004 354 CONS PK</td><td>Chemtrack Alaska</td><td>Eielson sediment removal (small follow-on)</td></tr>
+      <tr><td class="money">1.04</td><td>FA2521 45 CONS PK</td><td>HSG</td><td>NASA-funded environmental support</td></tr>
+      <tr><td colspan="4" class="note">Below $0.5M: asbestos abatement, mold abatement, range cleaning, emergency response — small statutory or safety-driven items only. <strong>FA8903 (the PFAS-program office) has only one $0.49M task order in FY26 YTD.</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Air Force PFAS signature.</strong> Six of the top 10 Air Force FY25 awards mention PFAS investigation, remediation, or response — totaling ~$35M+. In FY26 YTD, FA8903 (the 772nd Enterprise Sourcing Squadron) has issued only one small task order. This is the most visible "specific program paused" signature in the data and a strong candidate for a single DoD policy action targeting PFAS work specifically.
+  </div>
+
+  <h3>Sub-driver 3c — Navy Environmental Remediation Contracted, Strategic Work Preserved</h3>
+  <p>
+    Navy environmental obligations: $199M (FY24) → $139M (FY25) → <strong>$13M (FY26 YTD), −91%</strong>. The FY26 survivors concentrate in strategic-program-adjacent work and statutory compliance; broad-scope remediation and PFAS work is gone.
+  </p>
+
+  <p><strong>Top Navy FY25 awards — what was being awarded:</strong></p>
+  <table>
+    <thead>
+      <tr><th class="num">FY25 $M</th><th>NAVFAC Office</th><th>Recipient</th><th>Work</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="money">7.4</td><td>NAVFACSYSCOM Northwest</td><td>Cape-Weston JV3</td><td><strong>PFAS drinking water TCRA, NASWI Bangor</strong></td></tr>
+      <tr><td class="money">5.5</td><td>NAVFACSYSCOM Mid-Atlantic</td><td>USA Environmental</td><td>Site remediation</td></tr>
+      <tr><td class="money">5.1</td><td>NAVFACSYSCOM Mid-Atlantic</td><td>HGL-Aptim</td><td>Site 1 Phase III effluent piping</td></tr>
+      <tr><td class="money">5.1</td><td>NAVFACSYSCOM Pacific</td><td>Cape-Weston JV3</td><td>JBPHH Hawaii decision unit (likely Red Hill)</td></tr>
+      <tr><td class="money">4.0</td><td>NAVFACSYSCOM Northwest</td><td>Moran Environmental</td><td>E/A-18 mishap response Mt Rainier</td></tr>
+      <tr><td class="money">4.0</td><td>NAVFACSYSCOM Southwest</td><td>Cape-Weston JV3</td><td>MCAS Yuma UXO 1 cleanup</td></tr>
+      <tr><td class="money">3.6</td><td>NAVFACSYSCOM Pacific</td><td>Engineering/Remediation</td><td>MCB Camp Butler operational range clearance</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Navy FY26 YTD — what remains:</strong></p>
+  <table>
+    <thead>
+      <tr><th class="num">FY26 $M</th><th>Office</th><th>Recipient</th><th>Work</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="money">9.37</td><td>PAE Strategic Systems Programs</td><td>Toeroek Associates</td><td><strong>Strategic Systems Programs / Trident-adjacent</strong></td></tr>
+      <tr><td class="money">0.85</td><td>NSWC Philadelphia</td><td>Environmental Alternatives</td><td><strong>LM2500 radiological decontamination</strong></td></tr>
+      <tr><td class="money">0.50</td><td>NAVFACSYSCOM Southeast</td><td>Enhanced Environmental</td><td>T-45 plane crash response Kingsville (emergency)</td></tr>
+      <tr><td class="money">0.46</td><td>NAVFACSYSCOM Northwest</td><td>EA Engineering</td><td>Bangor (Trident sub base) operations</td></tr>
+      <tr><td class="money">0.44</td><td>NAVFACSYSCOM Marianas</td><td>Sundance EA Associates</td><td><strong>Serianthes nelsonii endangered species (ESA mandate)</strong></td></tr>
+      <tr><td colspan="4" class="note">Below $0.3M: groundwater sampling, indoor air quality, AQMD compliance — statutory items only. PFAS, CERCLA, BRAC, and operational range remediation are gone.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Navy survivors signature.</strong> The Navy FY26 work that continues is overwhelmingly strategic-program-adjacent (Trident, Strategic Systems Programs, radiological decontamination tied to nuclear-asset programs) or statutorily mandated (endangered species under ESA, AQMD air quality compliance, OSHA-driven abatements). Discretionary environmental restoration at active bases — including the FY25 PFAS work at Bangor and the Red Hill cleanup support at JBPHH — is gone.
+  </div>
+
+  <h3>Pattern signature: what was cut, what continues</h3>
+  <table>
+    <thead>
+      <tr><th>What was throttled in FY26</th><th>What continues in FY26</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>PFAS investigation and remediation (AF was a major program; Navy Bangor work paused)</td>
+        <td>Statutory work: asbestos abatement (OSHA), endangered species (ESA), AQMD air quality, mold abatement</td>
+      </tr>
+      <tr>
+        <td>CERCLA-style contaminated-site cleanup at active and closed installations</td>
+        <td>Strategic / nuclear-adjacent: Trident submarine program, Strategic Systems Programs, radiological decontamination</td>
+      </tr>
+      <tr>
+        <td>BRAC environmental cleanup (closed bases)</td>
+        <td>Overseas bases (Ramstein, Spangdahlem) — generally not in the domestic policy crosshair</td>
+      </tr>
+      <tr>
+        <td>Operational range cleanup (UXO, range clearance)</td>
+        <td>Emergency response (plane crashes, oil spills) — non-discretionary</td>
+      </tr>
+      <tr>
+        <td>USACE civil-works environmental projects in named cities (Baltimore, NY, SF, Boston)</td>
+        <td>Tightly-defined compliance work where statutory obligation is unambiguous</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout-blue">
+    <strong>Interpretation.</strong> The DoD pattern is consistent with the DOGE / efficiency-review approach observed at EPA: discretionary scope is cut; statutory and strategic-priority work is preserved. The October 17 USACE pause is the most visible specific event, but the pattern extends across Army, Air Force, and Navy environmental scopes simultaneously at the FY26 boundary. This points to a broader DoD-wide policy mechanism — not documented in a single public directive that we have identified, but visible in the data via consistent timing (FY26 boundary), consistent target scope (discretionary environmental restoration), and consistent survivor profile (statutory + strategic-adjacent + emergency + overseas).
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- KANSAS CITY EXCEPTION                                        -->
+<!-- ============================================================ -->
+<section>
+  <h2>5. Kansas City — Vehicle Refresh, Not Activity Migration <span class="tag tag-refined">Refined</span></h2>
+
+  <p>
+    An earlier read of the data — including IDV pool ceilings — suggested USACE Kansas City was the single exception to the Army FY26 cliff, growing 12.6× while other districts collapsed. That framing was an IDV-ceiling artifact. By actual new task-order and direct-award dollars (the methodology's preferred measure), Kansas City <strong>also contracted</strong>: $377M (FY24) → $99M (FY25) → $37M (FY26 YTD), a 63% drop year-over-year, in line with the broader Army pattern.
+  </p>
+
+  <p>
+    What's distinctive about Kansas City in FY26 is not new revenue, but a planned <em>vehicle refresh</em>: the establishment of a new 10-prime small-business HTRW IDIQ pool. The relevant question the user posed — did activity migrate to Kansas City from paused districts? — the data does not support. Three findings drive that conclusion.
+  </p>
+
+  <h3>Finding 1 — KC's actual new-award flow contracted, like everyone else</h3>
+  <table>
+    <thead>
+      <tr><th>FY</th><th class="num">KC AWARD-only $M</th><th class="num">New TOs</th><th class="num">New Direct Awards</th><th>Note</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FY24</td><td class="money">377.2</td><td class="num">28</td><td class="num">4</td><td>+ established 10 IDVs (Unrestricted PRAC MATOC)</td></tr>
+      <tr><td>FY25</td><td class="money">98.9</td><td class="num">~30</td><td class="num">few</td><td>—</td></tr>
+      <tr><td><strong>FY26 YTD</strong></td><td class="money"><strong>36.9</strong></td><td class="num"><strong>5</strong> (+10 placeholder $0 minimums)</td><td class="num">0</td><td>+ established 10 IDVs (Small Business PRAC MATOC)</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    The "5 substantive task orders + 10 placeholder $0 minimum-guarantee orders" pattern in FY26 reflects the new PRAC MATOC: each of the 10 new IDVs received a contractually-required $0 minimum-guarantee TO at the pool establishment. The 5 substantive task orders carry the actual $37M.
+  </p>
+
+  <h3>Finding 2 — KC's work has been ~95% in New Jersey for years, not just FY26</h3>
+  <p>
+    Geographic distribution of KC's AWARD-only task-order and direct-award dollars by physical place of performance:
+  </p>
+  <table>
+    <thead>
+      <tr><th>State of performance</th><th class="num">FY24 $M</th><th class="num">FY25 $M</th><th class="num">FY26 YTD $M</th><th class="pct">% of KC $</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>New Jersey</td><td class="money">349.9</td><td class="money">85.6</td><td class="money">32.8</td><td class="pct">~92%</td></tr>
+      <tr><td>New York</td><td class="money">14.5</td><td class="money">1.1</td><td class="money">0.0</td><td class="pct">~3%</td></tr>
+      <tr><td>Oregon</td><td class="money">0.0</td><td class="money">7.4</td><td class="money">0.1</td><td class="pct">~2%</td></tr>
+      <tr><td>Kansas (district-local)</td><td class="money">11.1</td><td class="money">0.0</td><td class="money">4.0</td><td class="pct">~3%</td></tr>
+      <tr><td>Other (CA, ME, MO)</td><td class="money">1.8</td><td class="money">4.8</td><td class="money">0.0</td><td class="pct">~1%</td></tr>
+    </tbody>
+  </table>
+
+  <p>
+    Kansas City District is the USACE lead district for environmental remediation work under interagency support agreement with EPA Region 2 (New Jersey, New York, Puerto Rico). The largest FY26 task order — $29.4M Mansfield Trail OU2 in New Jersey, awarded to Cape Environmental Management under parent IDV W912DQ25D3002 — is part of that long-standing pattern. It is not work that geographically belongs to Baltimore being rerouted; the EPA-Region-2 remediation work has been flowing through Kansas City since at least FY24.
+  </p>
+
+  <h3>Finding 3 — The FY26 PRAC MATOC is a planned vehicle refresh, not a post-pause scramble</h3>
+  <p>
+    Kansas City established two structurally identical IDIQ pools two years apart:
+  </p>
+  <table>
+    <thead>
+      <tr><th>Pool</th><th>Established</th><th class="num">Primes</th><th class="num">Per-prime ceiling</th><th>Notable awardees</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Unrestricted PRAC MATOC</td><td class="date">FY24</td><td class="num">10</td><td class="money">$245 M</td><td>Tetra Tech EC, Aptim Federal, AES-ESFS JV II, EA Engineering, Parsons, Sevenson, Environmental Chemical, Hydrogeologic, AECOM Technical, Cape Environmental</td></tr>
+      <tr><td>Small Business PRAC MATOC</td><td class="date">2025-10-14</td><td class="num">10</td><td class="money">$245 M</td><td>Sevenson, LATA-CTI JV, Renova, AES-ESFS JV II, CAPE-APTIM JV1, FPM-AECOM JV2, Hydrogeologic, Environmental Chemical Corp, EA Engineering, BHATE-ER JV</td></tr>
+    </tbody>
+  </table>
+
+  <p>
+    Same vehicle type, same district, same per-prime ceiling, same pool size, similar awardee list with some carryover. USACE Kansas City is a Center of Expertise for PRAC MATOCs and periodically refreshes these pools — the Small Business version in October 2025 was on the schedule per USACE Kansas City's June 2025 program briefing. Verified by GovConWire reporting<sup><a class="ref" href="#ref-prac-govcon">3</a></sup> and SAM.gov solicitation history.<sup><a class="ref" href="#ref-prac-sam">8</a></sup>
+  </p>
+
+  <h3>Direct answer to "did activity migrate from paused districts to Kansas City?"</h3>
+  <p>
+    <strong>No.</strong> Kansas City's actual new-award flow contracted 63% YoY in FY26 YTD — directionally consistent with the rest of USACE. The new $2.45B small-business PRAC MATOC pool is forward capacity (paper, awaiting task-order draws), not absorbed in-flight work that would have gone to Baltimore or Huntsville. And the geographic mix of KC's actual work hasn't shifted: it's been ~92% New Jersey across FY24, FY25, and FY26 YTD — Kansas City's long-standing EPA-Region-2 support role, not a sudden reroute.
+  </p>
+
+  <div class="callout">
+    <strong>What this might mean for FY27+.</strong> Two PRAC MATOC pools at Kansas City (FY24 Unrestricted + FY26 Small Business) together represent ~$4.9B in pre-qualified HTRW capacity that can absorb task orders if work materializes. If administration priorities shift to favor small-business HTRW execution, the FY26 pool is positioned. If work continues to flow at FY26's pace ($37M YTD for KC), only a small fraction of pool capacity will be drawn down. Track quarterly: task-order obligations against the 10 FY26 IDV parents (PIIDs W912DQ26DA001–W912DQ26DA010) will reveal whether the capacity is being utilized.
+  </div>
+
+  <h3>The Kansas City PRAC MATOC suite</h3>
+  <p>
+    On <strong>October 14, 2025 — three days before Vought's $11 bn USACE pause announcement</strong> — Kansas City District awarded 10 small-business primes positions on a Pre-Placed Remedial Action Contract (PRAC) Multiple-Award Task Order Contract (MATOC) for hazardous, toxic, and radioactive waste remediation supporting USACE Northwestern Division and EPA Region 2.<sup><a class="ref" href="#ref-prac-govcon">3</a></sup><sup><a class="ref" href="#ref-prac-sam">8</a></sup> Each awardee received a $245 M ceiling position:
+  </p>
+
+  <table>
+    <thead><tr><th>Awardee</th><th class="num">Per-prime ceiling</th></tr></thead>
+    <tbody>
+      <tr><td>Sevenson Environmental Services, Inc.</td><td class="money">$245 M</td></tr>
+      <tr><td>LATA-CTI JV LLC</td><td class="money">$245 M</td></tr>
+      <tr><td>Renova Environmental Company</td><td class="money">$245 M</td></tr>
+      <tr><td>AES-ESFS JV II LLC</td><td class="money">$245 M</td></tr>
+      <tr><td>CAPE-APTIM JV1, LLC</td><td class="money">$245 M</td></tr>
+      <tr><td>FPM-AECOM JV2</td><td class="money">$245 M</td></tr>
+      <tr><td>Hydrogeologic, Inc.</td><td class="money">$245 M</td></tr>
+      <tr><td>Environmental Chemical Corporation</td><td class="money">$245 M</td></tr>
+      <tr><td>EA Engineering, Science and Technology, Inc. PBC<sup><a class="ref" href="#ref-ea">9</a></sup></td><td class="money">$245 M</td></tr>
+      <tr><td>(10th awardee — not yet identified from public sources)</td><td class="money">$245 M</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    <strong>What the $245 M ceiling means.</strong> Each awardee can be obligated up to $245 M individually over the contract life. The pool's notional total is $2.45 B, but as a multi-award IDIQ the primes compete for task orders, and the government typically obligates well below the total notional ceiling over the contract life. Actual realized revenue across the pool depends on (a) how much HTRW remediation work materializes for USACE Northwestern Division + EPA Region 2, and (b) how task orders are distributed among the 10 primes. Treat the $245 M as a competitive position, not a guaranteed revenue figure.
+  </p>
+
+  <h3>Was the Oct 14 timing a rush before the pause?</h3>
+  <p>
+    No. USACE Kansas City's June 2025 program briefing publicly listed "HTRW Program — next planned call: October 2025" for this PRAC MATOC. The solicitation and source-selection cycle had been on the schedule for months before Vought's pause announcement. The PRAC MATOC supports statutorily mandated cleanup work (CERCLA / DERP) and is a small-business set-aside, neither of which falls into the "lower-priority civil works in blue-state geographies" category targeted by the Vought pause.
+  </p>
+
+  <h3>Is the Kansas City PRAC MATOC at risk of post-pause cancellation?</h3>
+  <p>
+    No evidence as of May 2026. SAM.gov continues to list the vehicle as active, and a November 19, 2025 USACE Kansas City District page on active MATOCs / SATOCs shows the HTRW vehicles with performance extending into 2026.<sup><a class="ref" href="#ref-nwk-matoc">10</a></sup> No reporting through May 2026 indicates DOGE, OMB, or USACE pulled back awards made in the Oct 1–17 window. The pause focused on ongoing or lower-priority projects under review for cancellation, not on voiding recently-competed competitive small-business IDIQ vehicles.
+  </p>
+
+  <div class="callout-green">
+    <strong>Interpretation.</strong> The Kansas City pool is the most visible "bright spot" in an otherwise collapsed USACE environmental award picture. Task orders against it will still face normal DOGE-style scrutiny on individual obligations, but the master vehicle has not been reported as cancelled or paused. The signal is that the FY26 contraction is policy-selective rather than blanket — statutorily mandated cleanup work under small-business vehicles is continuing where it aligns with administration priorities. Tracking actual task-order flow against this pool over the next 2–4 quarters will reveal whether the pre-qualified capacity is being utilized in practice.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- AVAILABLE VEHICLE CAPACITY                                   -->
+<!-- ============================================================ -->
+<section>
+  <h2>6. Available Vehicle Capacity (Reference)</h2>
+
+  <p>
+    Even with new-award volume contracted, several large IDIQ vehicles remain active and can absorb task-order obligations as agency priorities require. Listed here for reference — ceilings are notional capacity, not realized revenue, and multi-award pool ceilings are not additive (primes compete for task orders, and the government rarely obligates to total ceiling over a vehicle's life).
+  </p>
+
+  <h3>Active multi-award IDIQ pools (562910 + 541620 scope)</h3>
+  <table>
+    <thead>
+      <tr><th>Vehicle</th><th>Issuing agency</th><th class="num">Primes</th><th class="num">Per-prime ceiling</th><th class="num">Pool notional</th><th>Established</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>EARTH (Environmental, Analytical, Research, Technical, Hybrid Support Services)</td><td>EPA</td><td class="num">4</td><td class="money">$5.776 B</td><td class="money">$23.10 B</td><td class="date">Jul 2022</td></tr>
+      <tr><td>GLNPO-RRS (Great Lakes Remediation &amp; Restoration Services)</td><td>EPA Region 5 (GLNPO)</td><td class="num">3</td><td class="money">$300 M</td><td class="money">$900 M</td><td class="date">Jun 2021</td></tr>
+      <tr><td>ERRS V (Emergency &amp; Rapid Response Services V)</td><td>EPA Regions 5 &amp; 6</td><td class="num">2+</td><td class="money">$258–287 M</td><td class="money">~$545 M</td><td class="date">Jan 2022</td></tr>
+      <tr><td>HTRW Unrestricted PRAC MATOC</td><td>USACE Kansas City</td><td class="num">10</td><td class="money">$245 M</td><td class="money">$2.45 B</td><td class="date">FY24</td></tr>
+      <tr><td>HTRW Small-Business PRAC MATOC</td><td>USACE Kansas City</td><td class="num">10</td><td class="money">$245 M</td><td class="money">$2.45 B</td><td class="date">Oct 2025</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Major single-award DOE Environmental Management contracts in execution</h3>
+  <p class="note">
+    These represent forward-committed scope under existing vehicles — work that will continue to be performed regardless of new-award activity in FY26. Total active DOE-EM forward book: 192 contracts representing ~$22 B in committed scope, with the bulk rolling off CY2031 (see Section 2 for the full roll-off schedule).
+  </p>
+  <table>
+    <thead>
+      <tr><th class="num">Ceiling</th><th>Contract</th><th>Awardee</th><th class="date">PoP End</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="money">$7.39 B</td><td class="piid">89303723FEM400292</td><td>Savannah River Mission Completion (TO-6, Liquid Waste)</td><td class="date">2031-10-26</td></tr>
+      <tr><td class="money">$3.25 B</td><td class="piid">89303523FEM400032</td><td>United Cleanup Oak Ridge LLC</td><td class="date">2032-02-27</td></tr>
+      <tr><td class="money">$2.54 B</td><td class="piid">89303125FEM400428</td><td>Southern Ohio Cleanup (Portsmouth D&amp;D TO-3)</td><td class="date">2031-09-30</td></tr>
+      <tr><td class="money">$2.38 B</td><td class="piid">89304223FEM400000</td><td>Idaho Environmental Coalition (ICP Ten-Year Plan)</td><td class="date">2031-09-30</td></tr>
+      <tr><td class="money">$1.62 B</td><td class="piid">89303924FEM400054</td><td>Central Plateau Cleanup (Hanford TO-7)</td><td class="date">2027-09-30</td></tr>
+      <tr><td class="money">$1.03 B</td><td class="piid">89303723FEM400293</td><td>Savannah River Mission Completion (TO-7, Tank &amp; Ancillary)</td><td class="date">2031-10-26</td></tr>
+      <tr><td class="money">$631 M</td><td class="piid">89303324FEM400420</td><td>Aptim Federal Services (NY Naval Reactors Deactivation)</td><td class="date">2034-06-26</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout-blue">
+    <strong>Reading these tables.</strong> Active vehicle capacity is a structural feature of the market, not a forward-revenue forecast. Multi-award pools (top table) are competed gateway vehicles — pool membership gives the prime task-order rights but not obligated revenue, and total pool ceiling rarely fully obligates. Single-award DOE-EM contracts (bottom table) are one-to-one and ceilings are more directly tied to scope estimates, but even there ceilings are upper bounds. For BD positioning purposes, the multi-award pools represent the most accessible entry points to forward Federal environmental work; the DOE-EM single-award contracts represent committed scope where teaming or subcontracting would be the access path.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- WHAT WE RULED OUT                                            -->
+<!-- ============================================================ -->
+<section>
+  <h2>7. Hypotheses We Tested and Refuted</h2>
+
+  <h3>Refuted: "Awards are still being made; PoP starts are just being pushed out under FAR Overhaul friction" <span class="tag tag-refuted">Refuted</span></h3>
+  <p>
+    The Trump 2.0 Revolutionary FAR Overhaul + the April 30, 2026 Executive Order on federal contracting impose new approval layers on cost-reimbursement contracts. The hypothesis was that this friction was creating 3–9 month delays between award and PoP start, making FY26 look worse by PoP-start FY than it actually is by award-date FY.
+  </p>
+  <p>
+    The action-date FY view tests this directly. <strong>Median action-date → PoP-start delay is 0 days across every FY in scope</strong> (FY22 through FY26). 74–90% of awards have same-or-earlier PoP-start than action-date in every FY. FY26's lag distribution is statistically identical to FY25's. There is no delay reservoir. Action-date and PoP-start views of FY26 agree to within 3% on AWARD-class dollars. The FY26 contraction is real awards-down, not timing-shift.
+  </p>
+
+  <h3>Refuted: "FAR Overhaul fixed-price-default mandate is suppressing cost-type environmental contracts" <span class="tag tag-refuted">Refuted</span></h3>
+  <p>
+    Cost-type share of dollars by FY: 50% (FY22), 72% (FY23, mega-TO inflated), 30% (FY24), 51% (FY25), <strong>51% (FY26 YTD)</strong>. Cost-type share by award count actually rose slightly in FY26 (7.2% vs ~5% baseline). Environmental remediation work qualifies under longstanding FAR 16.3 / 16.4 guidance for the "scope-of-work uncertain" exception that the new EO and the FAR Overhaul both preserve — unknown contamination extent and iterative cleanup are exactly the canonical justifications. The new fixed-price-default mandate is least likely to bite in environmental NAICS, and the data confirms it isn't.
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<!-- OUTSTANDING / UNKNOWN                                        -->
+<!-- ============================================================ -->
+<section>
+  <h2>8. Outstanding / Unknown</h2>
+
+  <table>
+    <thead><tr><th>Question</th><th>Status</th><th>What it would take to close</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>"FY signed" approximation bias</strong> — our "new awards per FY" counts use each award's earliest in-window action_date as a proxy for FY signed. For contracts signed before FY22 with in-window modifications, this misclassifies the first in-window mod as a "new award." Bias is largest in FY22 (overstates baseline) and minimal in FY26 (most recent year). Headline FY26 contraction is robust; FY22 baseline is somewhat inflated.</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>Re-run the Fabric extraction without the FY-range filter (or restricted to AWARD-class only for the entire history) so <code>min(action_date)</code> per award is unambiguous. Alternatively, add award-level summary fields (<code>award_base_action_date</code>) to the ingestion pipeline.</td>
+      </tr>
+      <tr>
+        <td><strong>IIJA / IRA tagging</strong> — how much of the pre-2025 buildup was bipartisan-infrastructure or inflation-reduction supplemental funding?</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>Add <code>disaster_emergency_fund_codes</code> to the Fabric master pipeline. Indirect inference from public reporting: IIJA environmental funds flowed more through 924110 / 541715 / states than directly into 562910 / 541620.</td>
+      </tr>
+      <tr>
+        <td><strong>Kansas City PRAC MATOC utilization</strong> — is the $2.45 B capacity translating into actual task-order obligations, or is it idle paper?</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>Track task-order obligations under the 10 parent IDV PIIDs over the next 2–4 quarters. May warrant a dedicated extraction once enough task-order activity has accrued.</td>
+      </tr>
+      <tr>
+        <td><strong>EPA EARTH IDIQ utilization</strong> — are the four parallel $5.776 B EARTH vehicles still drawing task orders at expected pace under the new EPA leadership?</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>EPA-EARTH-specific extraction filtering on parent_award_id_piid for the four EARTH master contracts. Monthly task-order flow comparison pre/post inauguration would be definitive.</td>
+      </tr>
+      <tr>
+        <td><strong>Vought pause project list</strong> — was Huntsville (and other unannounced districts) formally on the pause list, or did their collapse have a separate driver?</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>Primary-source release of the actual paused-project list (still unreleased as of May 2026). Until then, the pattern is consistent with the pause but not directly attributable for un-named districts.</td>
+      </tr>
+      <tr>
+        <td><strong>Existing-contract obligation flow</strong> — even with new awards collapsed, are obligations on in-flight contracts still flowing at pre-FY26 rates? That tells us whether revenue is also contracting or just new business.</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>Transaction-grain obligation extraction by month, anchored on action_date, restricted to contracts with award_base_action_date in prior FYs. Different cut than the action-date FY view used here.</td>
+      </tr>
+      <tr>
+        <td><strong>Forward-looking — will the pause reverse?</strong> Vought's stated rationale was the government shutdown; the pauses could in principle reverse with budget deals. However, the prolonged opacity of the project list, combined with concurrent FAR Overhaul and DOGE friction, suggests the practical effect is closer to a structural reset than a temporary pause.</td>
+        <td><span class="tag tag-open">Open</span></td>
+        <td>Quarterly monitoring of cancellations vs reinstatements once a budget agreement is reached. Track FY27 award activity in the same NAICS to test for rebound.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================ -->
+<!-- METHODOLOGY (appendix)                                       -->
+<!-- ============================================================ -->
+<section>
+  <h2>9. Methodology</h2>
+
+  <h3>NAICS scope</h3>
+  <p>
+    Two NAICS codes only: <strong>562910 Remediation Services</strong> and <strong>541620 Environmental Consulting Services</strong>. These are the two NAICS where 100% of activity is environmental work; the other five codes that appeared in the initial Power BI exploration (541330, 541380, 541611, 541715, 924110) are broad-scope codes that mix environmental and non-environmental work and require keyword-based filtering to isolate the environmental subset. Excluding them removes ambiguity at minimal coverage cost — 562910 + 541620 carry the bulk of unambiguously environmental volume.
+  </p>
+
+  <h3>Fiscal year anchor</h3>
+  <p>
+    Primary anchor: <strong>award action date</strong> (when a contract action was signed). Secondary anchor: <strong>period of performance start date</strong> (when work begins). The two anchors produce different FY assignments when a contract is signed late in one FY but starts performance in the next — which is common for environmental remediation task orders. Comparing the two anchors against each other is the cleanest test of whether observed contractions reflect actual award slowdown versus shifted performance timing.
+  </p>
+
+  <h3>Data sources</h3>
+  <ul>
+    <li><strong>USAspending.gov</strong> contract-action records, ingested into Microsoft Fabric as the master delta table <code>all_source_files</code>. Extraction-anchored on action_date_fiscal_year; covers FY22 through FY26-YTD (as of May 11, 2026). Six pre-aggregated peel-off parquets generated.</li>
+    <li><strong>USAspending.gov Custom Award download</strong> (Power BI export, May 8, 2026 snapshot) for the original PoP-start-anchored exploration of all seven candidate NAICS.</li>
+    <li><strong>Primary-source verification</strong> for policy claims: CBS News, CNBC, Roll Call, GovConWire, SAM.gov, USACE District public pages, EA Engineering press release (citations in References section).</li>
+  </ul>
+
+  <h3>Caveats</h3>
+  <ul>
+    <li><strong>IDV ceilings are excluded from $ totals.</strong> Multi-award IDIQ pool ceilings are not additive across awardees (a $245M-per-prime × 10-prime pool is competed for task orders, not a $2.45B incremental spend), and both single- and multi-award vehicles routinely under-obligate over their life. Vehicle capacity is reported separately in Section 6 as reference context, not summed into the contraction-story totals.</li>
+    <li><strong>"FY signed" is an approximation.</strong> The Fabric master table does not carry award-summary fields, so each award's FY is derived as the FY of its earliest action_date — which captures the original signing FY <em>if</em> that signing falls inside our FY22–FY26 extraction window. For contracts originally signed before FY22 that received in-window modifications, we capture the earliest in-window modification rather than the actual signing date — overstating FY22's new-award count somewhat. This bias is largest in FY22 (the earliest in-window year) and minimal in FY26 (the most recent year — an old contract being dormant for 5 years then modified in FY26 is unusual). The FY26 contraction conclusion is robust to this bias; if anything, an inflated FY22 baseline makes the trajectory look less dramatic than it actually is. A future extraction without the FY filter (or directly using award-level summary fields if those are added to the master) would close this cleanly — flagged in Section 8.</li>
+    <li>USAspending data has a known reporting lag of several weeks to months for the most recent FY. FY26 figures are 7 months in (October 2025 through April 2026) and may rise slightly as backlogged actions are reported, but the magnitude of the gap to FY25 makes the underlying trend robust.</li>
+    <li>The Fabric master table does not currently carry the <code>disaster_emergency_fund_codes</code> column. This means IIJA-funded vs base-appropriation work cannot be cleanly separated in this analysis. Best inference is that the FY26 contraction is policy- and pipeline-driven rather than the end of an IIJA "sugar high" in 562910 / 541620, but direct confirmation requires that column to be added to the next ingestion-pipeline iteration.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<!-- REFERENCES                                                   -->
+<!-- ============================================================ -->
+<section class="references">
+  <h2>References</h2>
+
+  <ol>
+    <li id="ref-doge-epa">
+      DOGE / EPA contract cancellation rounds, February–March 2025 (EPA Administrator announcements; multiple rounds cancelling hundreds of grants and contracts across nine environmental-justice and DEI-coded programs). Reporting compiled and aligned to data via Grok external review on 2026-05-11; see <code>grok-response-v2.md</code> in the project folder for source citations.
+    </li>
+    <li id="ref-vought-cbs">
+      Brennan Smith, "Army Corps of Engineers pauses $11 billion in projects, including in 4 Democratic cities, budget chief says," <em>CBS News</em>, October 17, 2025. <a href="https://www.cbsnews.com/news/government-shutdown-army-corps-of-engineers-projects-pause-11-billion/" target="_blank" rel="noopener">cbsnews.com/news/government-shutdown-army-corps-of-engineers-projects-pause-11-billion/</a>
+    </li>
+    <li id="ref-prac-govcon">
+      "USACE Kansas City Awards 10 Small Businesses Spots on PRAC MATOC for HTRW Cleanup," <em>GovConWire</em>, October 16, 2025. <a href="https://www.govconwire.com/articles/usace-prac-matoc-htrw-cleanup" target="_blank" rel="noopener">govconwire.com/articles/usace-prac-matoc-htrw-cleanup</a>
+    </li>
+    <li id="ref-eo-dei">
+      Executive Order 14151, "Ending Radical and Wasteful Government DEI Programs and Preferencing," January 20, 2025. Directed termination of equity-related grants and contracts and all environmental-justice / DEIA programs, preferences, and mandates "to the maximum extent allowed by law."
+    </li>
+    <li id="ref-omb-m25-13">
+      OMB Memorandum M-25-13, January 27, 2025, "Pause of Federal Financial Assistance" (rescinded January 29, 2025). Initiated review of IRA / IIJA "green new deal" obligations; review processes continued informally after the formal pause was rescinded.
+    </li>
+    <li id="ref-vought-cnbc">
+      "Army Corps of Engineers pausing $11 billion in projects over shutdown: Vought," <em>CNBC</em>, October 17, 2025. <a href="https://www.cnbc.com/2025/10/17/vought-budget-government-shutdown.html" target="_blank" rel="noopener">cnbc.com/2025/10/17/vought-budget-government-shutdown.html</a>
+    </li>
+    <li id="ref-rollcall">
+      "'Radio silence' on list of paused Army Corps projects," <em>Roll Call</em>, October 30, 2025. <a href="https://rollcall.com/2025/10/30/radio-silence-on-list-of-paused-army-corps-projects/" target="_blank" rel="noopener">rollcall.com/2025/10/30/radio-silence-on-list-of-paused-army-corps-projects/</a>
+    </li>
+    <li id="ref-prac-sam">
+      USACE Kansas City, Unrestricted PRAC MATOC opportunity record. SAM.gov. <a href="https://sam.gov/opp/3890b71dcd944b77868a929b25b82d06/view" target="_blank" rel="noopener">sam.gov/opp/3890b71dcd944b77868a929b25b82d06/view</a>
+    </li>
+    <li id="ref-ea">
+      "EA awarded USACE–Kansas City District PRAC Contract," <em>EA Engineering press release</em>, October 2025. <a href="https://eaest.com/ea-awarded-usace-kansas-city-district-prac-contract/" target="_blank" rel="noopener">eaest.com/ea-awarded-usace-kansas-city-district-prac-contract/</a>
+    </li>
+    <li id="ref-nwk-matoc">
+      Kansas City District Multiple-Award / Single-Award Task Order Contracts (MATOC / SATOC) listings. USACE Kansas City District public page (active vehicles as of November 2025). <a href="https://www.nwk.usace.army.mil/Business-With-Us/Small-Business/MATOC-SATOC/" target="_blank" rel="noopener">nwk.usace.army.mil/Business-With-Us/Small-Business/MATOC-SATOC/</a>
+    </li>
+  </ol>
+
+  <p class="note" style="margin-top: 14px;">
+    Underlying data source: USAspending.gov contract-action records, accessed via Microsoft Fabric (<code>all_source_files</code> delta table) and a complementary Power BI "Value by Contract" export. Six pre-aggregated peel-off parquets produced by the project's Fabric extraction notebook (<code>extraction/env_market_extraction.py</code>) drive the action-date analysis presented here. Detailed analytical cuts and Grok external-review exchanges are archived in the project folder (<code>findings.md</code>, <code>findings_action_date.md</code>, <code>grok-response.md</code>, <code>grok-response-v2.md</code>).
+  </p>
+</section>
+
+</div>
+</body>
+</html>
