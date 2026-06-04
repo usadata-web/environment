@@ -1,0 +1,510 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Federal Environmental Contracting Market — Landscape &amp; Outlook</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 14px; line-height: 1.5;
+  color: #1a1a1a; background: #f6f7f9;
+  margin: 0; padding: 24px 16px 64px;
+}
+.container { max-width: 1100px; margin: 0 auto; }
+header { margin-bottom: 28px; }
+h1 { margin: 0 0 6px 0; font-size: 28px; letter-spacing: -0.01em; line-height: 1.2; }
+.subtitle { color: #444; font-size: 16px; }
+.meta { color: #666; font-size: 12px; margin-top: 6px; }
+section {
+  background: white; border: 1px solid #e3e6ea; border-radius: 6px;
+  padding: 20px 24px; margin-bottom: 18px; page-break-inside: avoid;
+}
+h2 {
+  margin: 0 0 14px 0; font-size: 20px;
+  border-bottom: 1px solid #e3e6ea; padding-bottom: 8px;
+  color: #14171a;
+}
+h3 { margin: 18px 0 8px 0; font-size: 15px; color: #333; font-weight: 600; }
+p { margin: 8px 0; }
+p.note { color: #555; font-size: 12.5px; margin: 4px 0 12px 0; }
+strong { color: #14171a; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0; }
+th, td {
+  text-align: left; padding: 7px 10px;
+  border-bottom: 1px solid #eef1f4; vertical-align: top;
+}
+thead th {
+  background: #f0f3f7; font-weight: 600; color: #2a2f36;
+  border-bottom: 1px solid #d8dde3; white-space: nowrap;
+}
+tbody tr:hover { background: #fafbfc; }
+td.money { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.num   { text-align: right; font-variant-numeric: tabular-nums; }
+td.pct   { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+th.money, th.num, th.pct { text-align: right; }
+td.date  { font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.piid  { font-family: ui-monospace, "SF Mono", Consolas, monospace; white-space: nowrap; font-size: 12.5px; }
+td.delta-down { color: #c0392b; font-weight: 600; }
+td.delta-up   { color: #0a7f1f; font-weight: 600; }
+
+.summary-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 10px; margin-bottom: 14px;
+}
+.stat {
+  background: #f0f3f7; padding: 12px 14px;
+  border-radius: 5px; border: 1px solid #e3e6ea;
+}
+.stat-label { color: #555; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+.stat-value { font-size: 20px; font-weight: 700; margin-top: 4px; color: #14171a; line-height: 1.2; }
+.stat-sub { font-size: 11.5px; color: #666; margin-top: 4px; }
+
+.callout {
+  background: #fdfaf2; border-left: 3px solid #b07f1a;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+.callout-blue {
+  background: #f4f7fc; border-left: 3px solid #4070d6;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+.callout-red {
+  background: #fbf3f3; border-left: 3px solid #c0392b;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+.callout-green {
+  background: #f3f9f4; border-left: 3px solid #0a7f1f;
+  padding: 12px 16px; margin: 12px 0; font-size: 13.5px; border-radius: 0 4px 4px 0;
+}
+
+.bar-cell { width: 220px; vertical-align: middle; }
+.bar-track {
+  background: #eef1f4; border-radius: 3px; height: 14px;
+  position: relative; overflow: hidden;
+}
+.bar-fill {
+  height: 100%; background: linear-gradient(90deg, #4070d6, #5b8be0); border-radius: 3px;
+}
+.bar-fill-red { background: linear-gradient(90deg, #c0392b, #d65a4a); }
+.bar-fill-green { background: linear-gradient(90deg, #0a7f1f, #28a745); }
+
+.ref { font-size: 11px; vertical-align: super; color: #4070d6; text-decoration: none; }
+.ref:hover { text-decoration: underline; }
+.references ol { padding-left: 20px; }
+.references li { margin: 6px 0; font-size: 12.5px; color: #444; }
+.references a { color: #1f5cd6; text-decoration: none; word-break: break-word; }
+.references a:hover { text-decoration: underline; }
+
+.tag {
+  display: inline-block; padding: 1px 7px; border-radius: 10px;
+  font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.tag-confirmed { background: #e0f0e3; color: #0a7f1f; }
+.tag-refuted   { background: #fbe5e2; color: #c0392b; }
+.tag-refined   { background: #fdf2e0; color: #b07f1a; }
+.tag-open      { background: #e8eef9; color: #4070d6; }
+
+@media print {
+  body { background: white; padding: 0; font-size: 12px; }
+  section { border: 1px solid #ccc; box-shadow: none; page-break-inside: avoid; margin-bottom: 12px; }
+  .container { max-width: 100%; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; }
+  .summary-grid { gap: 6px; }
+  .stat { padding: 8px 10px; }
+  .stat-value { font-size: 16px; }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  a { color: #1a1a1a; text-decoration: none; }
+}
+
+@media (max-width: 750px) {
+  .summary-grid { grid-template-columns: repeat(2, 1fr); }
+}
+</style></head><body><div class="container">
+<header>
+  <h1>Federal Environmental Contracting Market — Landscape &amp; Outlook</h1>
+  <div class="subtitle">NAICS 562910 Remediation + 541620 Environmental Consulting · New-contract view, FY2019–FY2026</div>
+  <div class="meta">Source: USAspending.gov via Microsoft Fabric · Snapshot 2026-05-08 · AWARD-only (IDV ceilings excluded) · FY26 partial</div>
+</header>
+<div style="background:#eef2f8; border:1px solid #d8dde3; border-radius:6px; padding:11px 16px; margin-bottom:18px; font-size:13.5px;">
+  <strong>Companion reports</strong> &nbsp;
+  <a href="env_market_analysis.html" style="color:#1f5cd6; text-decoration:none;">▸ Why FY26 Is Contracting — market deep-dive</a>
+  &nbsp;·&nbsp;
+  <a href="ee_due_diligence.html" style="color:#1f5cd6; text-decoration:none;">▸ Energy &amp; Environment, LLC — company due diligence</a>
+  <div style="color:#777; font-size:11px; margin-top:4px;">Links resolve when the three reports are co-located in the same folder on the host.</div>
+</div>
+
+<section>
+  <h2>Executive Summary</h2>
+  <div class="summary-grid">
+    <div class="stat"><div class="stat-label">New-contract market (FY25)</div><div class="stat-value">$7.77bn</div><div class="stat-sub">new-award ceiling, 562910+541620</div></div>
+    <div class="stat"><div class="stat-label">New-award CAGR FY19→FY25</div><div class="stat-value">+16.4%</div><div class="stat-sub">ceiling; ex-DOE only +4%</div></div>
+    <div class="stat"><div class="stat-label">Firms competing (FY25)</div><div class="stat-value">1,086</div><div class="stat-sub">from ~1,800; per-firm activity flat</div></div>
+    <div class="stat"><div class="stat-label">Tribal share of 8(a) sole-source</div><div class="stat-value">~75%</div><div class="stat-sub">~36–43 parent enterprises</div></div>
+  </div>
+  <p>
+    The Federal environmental contracting market (Remediation + Environmental Consulting), measured as the <strong>ceiling value of new contracts
+    awarded each year</strong> (the addressable new-business signal — not backward-looking spend), grew at a <strong>+16.4% CAGR</strong>
+    from FY19 to FY25. That growth is concentrated, though: <strong>strip Department of Energy and the rest grew only ~4%/yr</strong>, and
+    FY24's $15.6B peak was nearly half a single Savannah River mega-award. New work then fell to <strong>$7.77bn in FY25</strong>, and FY26
+    is contracting (partial-year $1,394M) under the administration transition — analyzed in the companion <em>FY26 Contraction Analysis</em>.
+  </p>
+  <p>
+    Three themes matter most for leadership:
+  </p>
+  <ul>
+    <li><strong>Remediation (562910) is the market</strong> — it compounded ~21%/yr while Consulting (541620) stayed flat; but once DOE's incumbent-only mega-cleanups are removed, the <em>addressable</em> market grew only ~4%/yr. Demand is anchored in statutory cleanup (Superfund/CERCLA, DoD/DERP, PFAS).</li>
+    <li><strong>New-award volume contracted ~43%</strong> over a proportionally smaller field (per-firm activity is flat — fewer firms, not a winner-take-all shakeout) — <em>except</em> the <strong>tribal 8(a) lane, the most resilient niche</strong>: a steady ~36–43 parent enterprises (~80 operating subsidiaries) taking ~75% of 8(a) sole-source dollars.</li>
+    <li><strong>E&amp;E is a non-tribal 8(a) small business</strong> — its addressable lane (~$214M/yr, ~110 firms, flat-to-declining) is the smaller 8(a) sub-segment, and its standalone opportunity is low-single-digit-$M of new awards per year.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contents</h2>
+  <table>
+    <tbody>
+      <tr><td><a href="#q1">Market Size by Segment &amp; Historical Growth</a></td></tr>
+      <tr><td><a href="#q6">Where Growth &amp; Decline Are Concentrated</a></td></tr>
+      <tr><td><a href="#q7">Trend vs. Administration &amp; the FY26 Shift</a></td></tr>
+      <tr><td><a href="#q2">The 8(a) Environmental Segment</a></td></tr>
+      <tr><td><a href="#q3">The Competitive Field — How Many Firms, by Segment</a></td></tr>
+      <tr><td><a href="#q4">Top Firms (Last 3 Fiscal Years)</a></td></tr>
+      <tr><td><a href="#q12">Outlook — Short, Medium, Long Term</a></td></tr>
+      <tr><td><a href="#q13">Regulatory &amp; Policy Shifts to Watch</a></td></tr>
+      <tr><td><a href="#q14">E&amp;E's Standalone Opportunity</a></td></tr>
+      <tr><td><a href="#method">Methodology · References</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="q1">
+  <h2>Market Size by Segment &amp; Historical Growth</h2>
+  <p>
+    Federal environmental contracting in the two anchor NAICS — <strong>562910 Remediation Services</strong> and
+    <strong>541620 Environmental Consulting</strong> — measured as <strong>new contracts</strong> (each contract
+    counted once, in the fiscal year its period of performance starts), AWARD-only (task orders + direct awards;
+    IDV pool ceilings excluded — see note).
+  </p>
+  <table>
+    <thead><tr><th>Fiscal Year</th><th class="num">541620 Consulting</th><th class="num">562910 Remediation</th>
+      <th class="num">Total new $</th><th class="num"># new contracts</th><th class="bar-cell">vs peak (FY24)</th></tr></thead>
+    <tbody><tr><td>FY2019</td><td class='money'>$1,048M</td><td class='money'>$2,083M</td><td class='money'><strong>$3,131M</strong></td><td class='num'>6,732</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:20.0%;'></div></div></td></tr><tr><td>FY2020</td><td class='money'>$1,237M</td><td class='money'>$2,720M</td><td class='money'><strong>$3,956M</strong></td><td class='num'>5,401</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:25.3%;'></div></div></td></tr><tr><td>FY2021</td><td class='money'>$1,196M</td><td class='money'>$3,742M</td><td class='money'><strong>$4,938M</strong></td><td class='num'>5,078</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:31.6%;'></div></div></td></tr><tr><td>FY2022</td><td class='money'>$1,149M</td><td class='money'>$4,676M</td><td class='money'><strong>$5,825M</strong></td><td class='num'>5,086</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:37.3%;'></div></div></td></tr><tr><td>FY2023</td><td class='money'>$1,750M</td><td class='money'>$4,129M</td><td class='money'><strong>$5,879M</strong></td><td class='num'>5,072</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:37.6%;'></div></div></td></tr><tr><td>FY2024</td><td class='money'>$1,962M</td><td class='money'>$13,654M</td><td class='money'><strong>$15,616M</strong></td><td class='num'>4,726</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:100.0%;'></div></div></td></tr><tr><td>FY2025</td><td class='money'>$1,269M</td><td class='money'>$6,500M</td><td class='money'><strong>$7,769M</strong></td><td class='num'>3,828</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill' style='width:49.7%;'></div></div></td></tr><tr><td>FY2026 <span style='color:#b07f1a;'>(partial)</span></td><td class='money'>$328M</td><td class='money'>$1,065M</td><td class='money'><strong>$1,394M</strong></td><td class='num'>967</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-red' style='width:8.9%;'></div></div></td></tr></tbody>
+  </table>
+
+  <div class="summary-grid" style="margin-top:14px;">
+    <div class="stat"><div class="stat-label">Market CAGR FY19→FY25</div><div class="stat-value">16.4%</div>
+      <div class="stat-sub">$3,131M → $7,769M</div></div>
+    <div class="stat"><div class="stat-label">562910 Remediation CAGR</div><div class="stat-value">20.9%</div>
+      <div class="stat-sub">the growth engine</div></div>
+    <div class="stat"><div class="stat-label">541620 Consulting CAGR</div><div class="stat-value">3.2%</div>
+      <div class="stat-sub">flat by comparison</div></div>
+    <div class="stat"><div class="stat-label">FY24 one-time peak</div><div class="stat-value">$15.62bn</div>
+      <div class="stat-sub">DOE mega-task-orders</div></div>
+  </div>
+
+  <div class="callout-blue">
+    <strong>Read.</strong> New-contract value grew at a <strong>16.4% CAGR</strong> from FY19 ($3,131M)
+    to FY25 ($7,769M), led by <strong>Remediation (562910) at 20.9%</strong> while Consulting (541620) was
+    nearly flat (3.2%). But the growth is concentrated: <strong>strip Department of Energy and the rest of the market
+    compounded at only 4.1%</strong> ($2,846M→$3,630M) — about the pace of Consulting.
+    And FY24's $15.62bn is not a run-rate: a <strong>single Savannah River task order ($7,344M ceiling) is 47.0%
+    of the entire year</strong>, with DOE at 66.2% of FY24 and 53.3% of FY25. Those mega-awards go to incumbent
+    cleanup joint ventures — not addressable by a small / 8(a) / tribal firm — so the <em>addressable</em> market for firms like E&amp;E
+    is closer to the ex-DOE line. FY26 is a partial year (caveat below); the companion <em>FY26 Contraction Analysis</em> dissects the drop.
+  </div>
+
+  <div class="callout">
+    <strong>What this metric is — and isn't.</strong> We size the market as the <strong>total potential (ceiling) value of NEW contracts
+    awarded each fiscal year</strong> — the new opportunity that entered the market and is addressable by a firm pursuing new work. This is
+    deliberately <em>not</em> obligated/outlayed spend: obligations are backward-looking draw-downs on contracts often awarded years earlier,
+    which a business-development team cannot capture as new business. The working assumption is that the government spends at or near the ceiling
+    over a contract's life, with real variance both under and over. (For reference, obligated dollars over the same window are roughly flat at
+    ~0.1% CAGR — expected, and not the new-business signal this report measures.)
+  </div>
+
+  <p class="note">
+    <strong>Why IDV ceilings are also excluded.</strong> Indefinite-delivery vehicle (IDIQ/MATOC) ceilings establish capacity, not spend —
+    a 10-firm multi-award pool with a $245M-per-seat ceiling is not $2.45B of work, and the government rarely orders to ceiling.
+    For context, new IDV ceilings established in these NAICS ran $189.95bn in FY24 alone — an order of magnitude
+    above actual task-order flow. We track vehicles separately (Section 9 of the companion report) and never sum their ceilings into market size.
+  </p>
+</section>
+
+<section id="q6">
+  <h2>Where Growth &amp; Decline Are Concentrated</h2>
+  <p>Top 10 buyers (awarding sub-agencies) by FY25 new-contract value, AWARD-only, with FY19 baseline and FY24 peak.</p>
+  <table>
+    <thead><tr><th>Awarding Sub-Agency</th><th class="num">FY19</th><th class="num">FY24</th><th class="num">FY25</th><th class="pct">FY19→25</th></tr></thead>
+    <tbody><tr><td>Department of Energy</td><td class='money'>$285M</td><td class='money'>$10,345M</td><td class='money'>$4,139M</td><td class='pct delta-up'>+1353%</td></tr><tr><td>Department of the Army</td><td class='money'>$1,136M</td><td class='money'>$2,077M</td><td class='money'>$1,632M</td><td class='pct delta-up'>+44%</td></tr><tr><td>Environmental Protection Agency</td><td class='money'>$413M</td><td class='money'>$1,672M</td><td class='money'>$1,037M</td><td class='pct delta-up'>+151%</td></tr><tr><td>Department of the Navy</td><td class='money'>$203M</td><td class='money'>$198M</td><td class='money'>$139M</td><td class='pct delta-down'>-31%</td></tr><tr><td>Department of the Air Force</td><td class='money'>$114M</td><td class='money'>$156M</td><td class='money'>$126M</td><td class='pct delta-up'>+11%</td></tr><tr><td>National Oceanic and Atmospheric Administration</td><td class='money'>$55.8M</td><td class='money'>$243M</td><td class='money'>$86.4M</td><td class='pct delta-up'>+55%</td></tr><tr><td>U.S. Customs and Border Protection</td><td class='money'>$14.7M</td><td class='money'>$13.1M</td><td class='money'>$74.0M</td><td class='pct delta-up'>+403%</td></tr><tr><td>National Aeronautics and Space Administration</td><td class='money'>$28.5M</td><td class='money'>$46.7M</td><td class='money'>$63.1M</td><td class='pct delta-up'>+121%</td></tr><tr><td>U.S. Coast Guard</td><td class='money'>$21.4M</td><td class='money'>$35.4M</td><td class='money'>$47.7M</td><td class='pct delta-up'>+123%</td></tr><tr><td>Bureau of Reclamation</td><td class='money'>$29.5M</td><td class='money'>$31.5M</td><td class='money'>$45.7M</td><td class='pct delta-up'>+55%</td></tr></tbody>
+  </table>
+  <div class="callout-blue">
+    <strong>Read.</strong> <strong>Department of Energy</strong> is the dominant swing factor — from $285M
+    (FY19) to a $10,345M FY24 peak and back to $4,139M (FY25),
+    reflecting its Environmental Management cleanup mega-awards. <strong>Army (USACE)</strong> and <strong>EPA</strong> are the next-largest buyers and the
+    two most exposed to the FY26 policy contraction. Smaller growers — Customs &amp; Border Protection, NASA, Coast Guard, Bureau of Reclamation —
+    are rising off low bases. <strong>By service line, Remediation (562910) is the growth story</strong>
+    ($2,083M→$6,500M FY19→FY25); Consulting (541620) is structurally flat ($1,048M→$1,269M).
+  </div>
+</section>
+
+<section id="q7">
+  <h2>Trend vs. Administration &amp; the FY26 Shift</h2>
+  <p>
+    New-contract value by fiscal year, annotated by administration. FY19–FY24 fall under prior-administration budgets
+    (the federal FY ends Sept 30, so FY24 closed before the Jan 2025 inauguration). FY25 is the transition year; FY26 is the
+    first fiscal year executed entirely under the current administration.
+  </p>
+  <table>
+    <thead><tr><th>Fiscal Year</th><th class="num">New-contract $</th><th>Administration / budget context</th></tr></thead>
+    <tbody>
+      <tr><td>FY19</td><td class="money">$3,131M</td><td>Trump 1.0</td></tr>
+      <tr><td>FY20</td><td class="money">$3,956M</td><td>Trump 1.0</td></tr>
+      <tr><td>FY21</td><td class="money">$4,938M</td><td>Biden — IIJA enacted Nov 2021</td></tr>
+      <tr><td>FY22</td><td class="money">$5,825M</td><td>Biden — IIJA/IRA ramp</td></tr>
+      <tr><td>FY23</td><td class="money">$5,879M</td><td>Biden</td></tr>
+      <tr><td>FY24</td><td class="money">$15,616M</td><td>Biden — DOE EM mega-awards peak</td></tr>
+      <tr><td>FY25</td><td class="money">$7,769M</td><td><strong>Transition</strong> (inauguration Jan 2025; DOGE reviews begin) — see lag note</td></tr>
+      <tr><td>FY26 <span style="color:#b07f1a;">(partial ~7 mo)</span></td><td class="money delta-down">$1,394M</td><td><strong>First full Trump 2.0 FY</strong> — sharp contraction (≈$2,389M annualized)</td></tr>
+    </tbody>
+  </table>
+  <div class="callout-red">
+    <strong>The administration shift is the dominant FY26 signal.</strong> New-contract value fell from $7,769M (FY25)
+    to a partial-year $1,394M (FY26, ~7 months) — even an illustrative annualized run-rate of <strong>≈$2,389M</strong>
+    is a steep decline from FY25 and below pre-IIJA baselines. (The run-rate is illustrative: PoP-start anchoring books some awards to future
+    start dates, so this is not a literal 7/12 proration.) The companion <em>FY26 Contraction Analysis</em> attributes the drop to three confluent
+    drivers, roughly in descending order:
+    <strong>(1) the DOE Environmental Management bolus passing</strong> (front-loaded FY22–FY24, locked in execution through ~2031);
+    <strong>(2) EPA's post-inauguration step-down</strong> (DOGE / environmental-justice contract cancellations, ~halving the monthly run-rate);
+    and <strong>(3) a DoD-wide environmental-restoration pullback at the FY26 boundary</strong>, including the Oct 17, 2025 OMB pause of
+    $11B in Army Corps civil-works projects and a near-shutdown of Air Force PFAS investigation work.<sup><a class="ref" href="#refs">refs</a></sup>
+  </div>
+  <p class="note">
+    <strong>Snapshot / reporting-lag caveat.</strong> Both FY26 and (to a lesser extent) FY25 are still filling at the 2026-05-08 snapshot —
+    new awards are recorded with a lag, and the PoP-start anchor back-fills recent years from award actions still occurring. So the FY25→FY26
+    step and the most-recent firm-count declines are somewhat <em>understated</em> by snapshot timing; the contraction is real, but its raw
+    magnitude will soften as the data settles.
+  </p>
+</section>
+
+<section id="q2">
+  <h2>The 8(a) Environmental Segment</h2>
+  <p>8(a) Business Development program awards (sole-source + competed) within the two NAICS, AWARD-only, by PoP-start FY.</p>
+  <table>
+    <thead><tr><th>Fiscal Year</th><th class="num">541620</th><th class="num">562910</th>
+      <th class="num">Total 8(a) $</th><th class="pct">% of market</th></tr></thead>
+    <tbody><tr><td>FY2019</td><td class='money'>$209M</td><td class='money'>$485M</td><td class='money'><strong>$695M</strong></td><td class='pct'>22.2%</td></tr><tr><td>FY2020</td><td class='money'>$206M</td><td class='money'>$507M</td><td class='money'><strong>$712M</strong></td><td class='pct'>18.0%</td></tr><tr><td>FY2021</td><td class='money'>$259M</td><td class='money'>$515M</td><td class='money'><strong>$775M</strong></td><td class='pct'>15.7%</td></tr><tr><td>FY2022</td><td class='money'>$168M</td><td class='money'>$403M</td><td class='money'><strong>$570M</strong></td><td class='pct'>9.8%</td></tr><tr><td>FY2023</td><td class='money'>$203M</td><td class='money'>$619M</td><td class='money'><strong>$822M</strong></td><td class='pct'>14.0%</td></tr><tr><td>FY2024</td><td class='money'>$293M</td><td class='money'>$713M</td><td class='money'><strong>$1,006M</strong></td><td class='pct'>6.4%</td></tr><tr><td>FY2025</td><td class='money'>$249M</td><td class='money'>$539M</td><td class='money'><strong>$788M</strong></td><td class='pct'>10.1%</td></tr><tr><td>FY2026 <span style='color:#b07f1a;'>(partial)</span></td><td class='money'>$44.7M</td><td class='money'>$98.5M</td><td class='money'><strong>$143M</strong></td><td class='pct'>10.3%</td></tr></tbody>
+  </table>
+  <p class="note">8(a) is a modest but durable slice — roughly 10–18% of the market by dollar in a typical year, concentrated in Remediation (562910).</p>
+
+  <h3>8(a) Sole Source — the dominant 8(a) channel — is predominantly tribal</h3>
+  <table>
+    <thead><tr><th>Fiscal Year</th><th class="num">Tribal 8(a)</th><th class="num">Non-tribal 8(a)</th>
+      <th class="num">Total 8(a) SS</th><th class="pct">% tribal</th><th class="bar-cell">tribal share</th></tr></thead>
+    <tbody><tr><td>FY2019</td><td class='money'>$315M</td><td class='money'>$176M</td><td class='money'><strong>$492M</strong></td><td class='pct'>64.2%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:64.2%;'></div></div></td></tr><tr><td>FY2020</td><td class='money'>$387M</td><td class='money'>$152M</td><td class='money'><strong>$539M</strong></td><td class='pct'>71.8%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:71.8%;'></div></div></td></tr><tr><td>FY2021</td><td class='money'>$332M</td><td class='money'>$159M</td><td class='money'><strong>$491M</strong></td><td class='pct'>67.6%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:67.6%;'></div></div></td></tr><tr><td>FY2022</td><td class='money'>$312M</td><td class='money'>$144M</td><td class='money'><strong>$456M</strong></td><td class='pct'>68.4%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:68.4%;'></div></div></td></tr><tr><td>FY2023</td><td class='money'>$519M</td><td class='money'>$131M</td><td class='money'><strong>$650M</strong></td><td class='pct'>79.9%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:79.9%;'></div></div></td></tr><tr><td>FY2024</td><td class='money'>$695M</td><td class='money'>$122M</td><td class='money'><strong>$818M</strong></td><td class='pct'>85.0%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:85.0%;'></div></div></td></tr><tr><td>FY2025</td><td class='money'>$515M</td><td class='money'>$148M</td><td class='money'><strong>$663M</strong></td><td class='pct'>77.6%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:77.6%;'></div></div></td></tr><tr><td>FY2026 <span style='color:#b07f1a;'>(partial)</span></td><td class='money'>$86.3M</td><td class='money'>$13.3M</td><td class='money'><strong>$99.6M</strong></td><td class='pct'>86.6%</td><td class='bar-cell'><div class='bar-track'><div class='bar-fill-green' style='width:86.6%;'></div></div></td></tr></tbody>
+  </table>
+  <div class="callout-green">
+    <strong>Key finding.</strong> Within the <strong>8(a) <em>sole-source</em> channel specifically</strong> — the primary 8(a) capture
+    route — <strong>tribally-owned firms (ANCs, NHOs, and American-Indian-Tribe-owned entities) take 74.9% of the dollars
+    (FY19–FY25 average)</strong>, ranging ~64% (FY19) to ~85% (FY24) and sitting ~80% in recent years. Non-tribal 8(a) firms compete for
+    the rest. Authoritative split from USAspending's tribal-ownership flags (not a name heuristic). <em>Scope note:</em> this is within the
+    8(a) sole-source bucket only; across the <strong>whole</strong> market, all-tribal firms (8(a) and not) are a smaller ~14%
+    of total FY25 new-contract dollars — the broader, and arguably more decision-relevant, tribal footprint.
+  </div>
+</section>
+
+<section id="q3">
+  <h2>The Competitive Field — How Many Firms, by Segment</h2>
+  <p>Distinct prime contractors (rolled to recipient parent where available) winning new environmental contracts each FY, by ownership segment.</p>
+  <table>
+    <thead><tr><th>Fiscal Year</th><th class="num">Non-8(a) firms</th><th class="num">Non-tribal 8(a)</th>
+      <th class="num">Tribal 8(a)</th><th class="num">All firms competing</th></tr></thead>
+    <tbody><tr><td>FY2019</td><td class='num'>1,564</td><td class='num'>204</td><td class='num'>82</td><td class='num'><strong>1,819</strong></td></tr><tr><td>FY2020</td><td class='num'>1,351</td><td class='num'>161</td><td class='num'>82</td><td class='num'><strong>1,563</strong></td></tr><tr><td>FY2021</td><td class='num'>1,240</td><td class='num'>154</td><td class='num'>82</td><td class='num'><strong>1,450</strong></td></tr><tr><td>FY2022</td><td class='num'>1,222</td><td class='num'>146</td><td class='num'>80</td><td class='num'><strong>1,426</strong></td></tr><tr><td>FY2023</td><td class='num'>1,253</td><td class='num'>127</td><td class='num'>81</td><td class='num'><strong>1,438</strong></td></tr><tr><td>FY2024</td><td class='num'>1,136</td><td class='num'>130</td><td class='num'>86</td><td class='num'><strong>1,333</strong></td></tr><tr><td>FY2025</td><td class='num'>916</td><td class='num'>110</td><td class='num'>75</td><td class='num'><strong>1,086</strong></td></tr><tr><td>FY2026 <span style='color:#b07f1a;'>(partial)</span></td><td class='num'>394</td><td class='num'>38</td><td class='num'>25</td><td class='num'><strong>451</strong></td></tr></tbody>
+  </table>
+  <div class="summary-grid" style="margin-top:14px;">
+    <div class="stat"><div class="stat-label">Firms competing FY25</div><div class="stat-value">1,086</div>
+      <div class="stat-sub">from 1,819 in FY19</div></div>
+    <div class="stat"><div class="stat-label">Per-firm activity</div><div class="stat-value">~3.5/firm</div>
+      <div class="stat-sub">flat (was 3.7) — volume down, not a shakeout</div></div>
+    <div class="stat"><div class="stat-label">Tribal 8(a) subsidiaries</div><div class="stat-value">75 → ~41</div>
+      <div class="stat-sub">roll up to ~41 parent enterprises</div></div>
+    <div class="stat"><div class="stat-label">Non-tribal 8(a) firms FY25</div><div class="stat-value">110</div>
+      <div class="stat-sub">from 204 in FY19</div></div>
+  </div>
+  <div class="callout-green">
+    <strong>The standout structural finding.</strong> What looks like "consolidation" is really <strong>lower new-award volume over a
+    proportionally smaller field</strong>: new contracts fell ~43% (FY19 6,732 → FY25 3,828) and firms fell a similar
+    ~40% (1,819→1,086), so <strong>per-firm activity is essentially unchanged (~3.5 contracts/firm)</strong> — fewer firms each doing
+    about the same, not winners absorbing the field. Against that backdrop the <strong>tribal 8(a) lane is the most resilient segment</strong>:
+    its operating-subsidiary count held in a tight <strong>75–86 band (75 in FY25)</strong>, and those ~80 subsidiaries roll up to only
+    <strong>~36–43 parent enterprises (ANCs / NHOs / tribes)</strong> — the true count of competing rivals, also stable. Non-8(a) firms
+    fell ~1,560→~920 and non-tribal 8(a) 204→110.
+  </div>
+  <p class="note">
+    <strong>Grain &amp; partial-year notes.</strong> The firm-count table mixes grains: tribal counts are operating <em>subsidiaries</em> (one ANC/tribe
+    fields several 8(a) subsidiaries that compete as one enterprise), while non-tribal and non-8(a) are firm-level — the parent rollup
+    (<code>consolidated_owner</code>) exists only for tribal rows, so it can't be applied symmetrically. For rivals, read the ~36–43 tribal
+    parents; for competing seats/vehicles, the ~80 subsidiaries. <strong>FY26 is a partial year</strong> — its 451 firms reflect ~7 months of
+    accumulation (distinct-firm counts build over the year) and are <em>not</em> comparable to full years.
+  </p>
+</section>
+
+<section id="q4">
+  <h2>Top Firms (Last 3 Fiscal Years, FY23–FY25)</h2>
+  <p>Ranked by total new-contract ceiling value, AWARD-only, FY23–FY25 combined. Three views: overall, tribal 8(a) (rolled to tribal parent), and non-tribal 8(a).</p>
+
+  <h3>Overall — all segments</h3>
+  <table><thead><tr><th>Prime Contractor</th><th class="num">FY23–25 $</th><th class="num"># contracts</th></tr></thead>
+    <tbody><tr><td>Savannah River Mission Completion, Llc</td><td class='money'>$8,455M</td><td class='num'>5</td></tr><tr><td>Pae-Parsons Global Logistics Services, Llc</td><td class='money'>$4,107M</td><td class='num'>18</td></tr><tr><td>Central Plateau Cleanup Company  Llc</td><td class='money'>$1,061M</td><td class='num'>14</td></tr><tr><td>APTIM (Veritas Capital)</td><td class='money'>$734M</td><td class='num'>6</td></tr><tr><td>Sevenson Environmental Services, Inc.</td><td class='money'>$723M</td><td class='num'>22</td></tr><tr><td>Ea Engineering, Science, And Technology, Inc., Pbc</td><td class='money'>$683M</td><td class='num'>229</td></tr><tr><td>Tetra Tech, Inc.</td><td class='money'>$502M</td><td class='num'>371</td></tr><tr><td>Hydrogeologic, Inc.</td><td class='money'>$478M</td><td class='num'>92</td></tr><tr><td>Eastern Research Group Inc</td><td class='money'>$453M</td><td class='num'>235</td></tr><tr><td>Energy Technology Alliance Llc</td><td class='money'>$325M</td><td class='num'>83</td></tr></tbody></table>
+  <p class="note">The top of the table is dominated by Department of Energy Environmental Management cleanup primes (Savannah River, Central Plateau, PAE-Parsons) — large single mega-awards. Below them sit the recurring environmental-services majors (EA Engineering, Tetra Tech, Sevenson, AECOM, HydroGeoLogic) that win many smaller task orders.</p>
+
+  <h3>Tribal 8(a) leaders — by tribal parent</h3>
+  <p class="note">Rolled up to the parent tribal entity (ANC / NHO / tribe) via <code>consolidated_owner</code>, since these parents field multiple operating subsidiaries that compete as one enterprise. "# operating cos" = distinct subsidiaries the parent won under in this window.</p>
+  <table><thead><tr><th>Tribal Parent</th><th class="num">FY23–25 $</th><th class="num"># contracts</th><th class="num"># operating cos</th></tr></thead>
+    <tbody><tr><td>Calista Corporation</td><td class='money'>$238M</td><td class='num'>90</td><td class='num'>5</td></tr><tr><td>Hawaiian Native Corporation</td><td class='money'>$180M</td><td class='num'>58</td><td class='num'>6</td></tr><tr><td>Hui Huliau</td><td class='money'>$159M</td><td class='num'>1</td><td class='num'>1</td></tr><tr><td>Bering Straits Native Corporation</td><td class='money'>$142M</td><td class='num'>40</td><td class='num'>3</td></tr><tr><td>Olgoonik Corporation</td><td class='money'>$133M</td><td class='num'>19</td><td class='num'>1</td></tr><tr><td>Oneida Tribe Of Indians Of Wisconsin</td><td class='money'>$117M</td><td class='num'>51</td><td class='num'>2</td></tr><tr><td>Bristol Bay Native Corporation</td><td class='money'>$113M</td><td class='num'>75</td><td class='num'>9</td></tr><tr><td>The Cherokee Nation</td><td class='money'>$101M</td><td class='num'>82</td><td class='num'>8</td></tr><tr><td>Oneida Nation</td><td class='money'>$91.6M</td><td class='num'>12</td><td class='num'>2</td></tr><tr><td>Ahtna, Incorporated</td><td class='money'>$78.9M</td><td class='num'>56</td><td class='num'>5</td></tr></tbody></table>
+
+  <h3>Non-tribal 8(a) leaders</h3>
+  <table><thead><tr><th>Prime Contractor (Non-tribal 8(a))</th><th class="num">FY23–25 $</th><th class="num"># contracts</th></tr></thead>
+    <tbody><tr><td>Independent Strategic Management Solutions Inc</td><td class='money'>$98.1M</td><td class='num'>17</td></tr><tr><td>Environmental Research Group Llc</td><td class='money'>$40.1M</td><td class='num'>58</td></tr><tr><td>Bluestone Environmental Group, Inc.</td><td class='money'>$25.9M</td><td class='num'>46</td></tr><tr><td>Q &amp; A Diversified Llc</td><td class='money'>$24.0M</td><td class='num'>8</td></tr><tr><td>Trinity Analysis And Development Corp.</td><td class='money'>$23.8M</td><td class='num'>1</td></tr><tr><td>Environmental Compliance Consultants, Inc.</td><td class='money'>$21.9M</td><td class='num'>9</td></tr><tr><td>Alpha Facilities Solutions  Llc</td><td class='money'>$20.1M</td><td class='num'>6</td></tr><tr><td>Property &amp; Environmental Management Inc</td><td class='money'>$13.5M</td><td class='num'>25</td></tr><tr><td>Meadows Cmpg, Inc.</td><td class='money'>$12.5M</td><td class='num'>37</td></tr><tr><td>Whitetail Environmental, Llc</td><td class='money'>$11.9M</td><td class='num'>10</td></tr></tbody></table>
+  <p class="note">Full 5-year firm-level detail (FY21–FY25) is available in the underlying extract (<code>env_vendor_fy.parquet</code>) for any deeper cut by segment, NAICS, or agency.</p>
+</section>
+
+<section id="q12">
+  <h2>Outlook — Short, Medium, Long Term <span class="tag tag-open">Analysis</span></h2>
+  <p class="note">Forward-looking assessment grounded in the contract-data trends above plus prior external review (Grok) and verified policy reporting. Labeled as analysis, not measured data.</p>
+
+  <h3>Short term (next 12 months) — <span style="color:#c0392b;">Negative</span></h3>
+  <p>
+    FY26 new-contract activity is running far below trajectory ($7,769M FY25 → $1,394M partial FY26) and the
+    suppressing forces are still in effect: the DOE mega-award bolus is in execution (not award) mode, EPA contracting remains depressed under
+    DOGE/EJ cancellations, and the Oct 2025 USACE pause plus DoD restoration pullback have not visibly reversed. Expect continued softness through FY26.
+  </p>
+  <h3>Medium term (1–3 years) — <span style="color:#b07f1a;">Mixed / stabilizing</span></h3>
+  <p>
+    There is a durable demand base: environmental remediation is largely <strong>statutorily mandated</strong> (CERCLA/Superfund, DERP/military
+    cleanup, state compliance), so the liability is unlikely to be zeroed — only deferred. But the <em>annual contract flow still flexes with
+    appropriations and enforcement pace</em> (the report's own EPA series swings from $413M to $1.67B and back), so "cannot fall below" overstates it;
+    a durable <em>floor</em>, not a fixed level. As deferred work re-enters the pipeline and FY27–28 budgets normalize, a partial recovery toward the
+    pre-FY24 baseline (~$5–6B/yr of new contracts) is plausible. The wildcard is whether the USACE civil-works pause and EPA posture persist or reverse
+    with budget settlements.
+  </p>
+
+  <div class="callout">
+    <strong>Mandated ≠ addressable — the statutory floor is largely already captured.</strong> The "durable demand" is real, but
+    <strong>65% of all new-award ceiling in FY22–FY26 ($23.89bn) is mandated cleanup</strong> — overwhelmingly Department of
+    Energy Environmental Management nuclear-legacy work (Savannah River, Hanford, Oak Ridge, Idaho, Portsmouth, West Valley) under the Atomic
+    Energy Act / CERCLA. And it is <strong>already awarded and locked into a handful of incumbent cleanup joint ventures: ~$14.07bn
+    (83% of the large mandated awards) runs on periods of performance ending 2030–2034, the bulk in 2031.</strong> So the mandate has
+    been <em>satisfied for the next ~5–9 years</em> — the forward <em>addressable</em> pool of new mandated work is small until those vehicles
+    recompete around the early 2030s.
+  </div>
+  <table>
+    <thead><tr><th>Largest mandated cleanup awards (FY22–FY26)</th><th>Incumbent awardee (JV)</th><th class="num">Ceiling</th><th class="num">PoP ends</th></tr></thead>
+    <tbody><tr><td>Savannah River — integrated mission completion (liquid waste / nuclear legacy)</td><td>Savannah River Mission Completion, Llc</td><td class='money'>$7,344M</td><td class='num'>2031</td></tr><tr><td>Portsmouth — D&amp;D (former uranium enrichment)</td><td>Pae-Parsons Global Logistics Services, Llc</td><td class='money'>$2,539M</td><td class='num'>2031</td></tr><tr><td>Savannah River — integrated mission completion (liquid waste / nuclear legacy)</td><td>Savannah River Mission Completion, Llc</td><td class='money'>$1,029M</td><td class='num'>2031</td></tr><tr><td>Hanford — Central Plateau cleanup</td><td>Central Plateau Cleanup Company  Llc</td><td class='money'>$1,000M</td><td class='num'>2027</td></tr><tr><td>Savannah River — integrated mission completion (liquid waste / nuclear legacy)</td><td>Savannah River Mission Completion, Llc</td><td class='money'>$987M</td><td class='num'>2023</td></tr><tr><td>Oak Ridge — reservation cleanup</td><td>Pae-Parsons Global Logistics Services, Llc</td><td class='money'>$728M</td><td class='num'>2032</td></tr><tr><td>Idaho Cleanup Project — 10-year plan</td><td>Pae-Parsons Global Logistics Services, Llc</td><td class='money'>$644M</td><td class='num'>2031</td></tr><tr><td>EM Consolidated Business Ctr (NY) — Naval Reactors deactivation</td><td>Veritas Capital Fund Management, L.L.C.</td><td class='money'>$630M</td><td class='num'>2034</td></tr></tbody>
+  </table>
+  <p class="note">
+    A statutorily-mandated demand floor, yes — but one that is <strong>incumbent-held and largely closed to new entrants</strong> until the
+    early-2030s recompete cycle. For a firm sizing its <em>own</em> shot at the work (rather than the market's total size), this is the most
+    decision-relevant nuance in the outlook. (Mandated-cleanup share is identified by award-description keywords — nuclear-legacy, CERCLA/Superfund,
+    DERP/military restoration — and is a conservative floor; the true share is a few points higher.)
+  </p>
+
+  <h3>Long term (3–5+ years) — <span style="color:#0a7f1f;">Cautiously positive, but concentrating</span></h3>
+  <p>
+    The underlying liabilities are durable: DOE EM has ~$22B of cleanup obligated through ~2031 (and decades of scope beyond), and Superfund/CERCLA
+    cleanup is perpetual. PFAS remediation is net-positive over the long run (PFOA/PFOS MCLs and the CERCLA hazardous-substance designation were
+    <em>retained</em> in 2025, and DoD installation cleanup is a multi-decade obligation) — though with a 2025 rollback at the margin (EPA proposed
+    rescinding 4 of the 6 PFAS drinking-water MCLs and extended compliance to ~2031). The long-run demand signal is intact. But <strong>new-award
+    volume has contracted</strong> (~40% fewer new contracts FY19→FY25) and dollars concentrate into large IDIQ/MATOC vehicles — so the opportunity
+    increasingly favors firms positioned on the right vehicles, with the tribal 8(a) lane the most resilient niche.
+  </p>
+</section>
+
+<section id="q13">
+  <h2>Regulatory &amp; Policy Shifts to Watch <span class="tag tag-open">Analysis</span></h2>
+  <p class="note">Drivers most likely to move Federal environmental contracting over the next 1–3 years, from verified reporting and prior external review.</p>
+  <table>
+    <thead><tr><th>Driver</th><th>Direction</th><th>What to watch</th></tr></thead>
+    <tbody>
+      <tr><td><strong>USACE civil-works pause (Oct 2025)</strong></td><td class="delta-down">Headwind / possibly reversible</td>
+        <td>$11B paused was framed as shutdown-related; a budget settlement could release some. The project list was never published — watch for reinstatements vs. cancellations.</td></tr>
+      <tr><td><strong>DOGE efficiency reviews + EPA EJ/DEI posture</strong></td><td class="delta-down">Headwind</td>
+        <td>Continued contract cancellations and a >$50k EPA sign-off regime. Environmental-justice-coded scopes remain the prime cancellation target.</td></tr>
+      <tr><td><strong>Revolutionary FAR Overhaul (fixed-price default; EO 14275, Apr 15 2025)</strong></td><td class="delta-down">Friction</td>
+        <td>EO 14275 "Restoring Common Sense to Federal Procurement" pushes fixed-price/performance-based as default and adds approval layers for cost-reimbursement; phased in through 2025–26 class deviations. Environmental remediation usually qualifies for the cost-reimbursement / "requirement not firmly defined" exception, so impact has been muted so far — but watch for tightening.</td></tr>
+      <tr><td><strong>IIJA / IRA wind-down</strong></td><td class="delta-down">Fading tailwind</td>
+        <td>The bipartisan-infrastructure and climate-law surge that lifted FY22–FY24 is largely obligated; less net-new supplemental funding ahead.</td></tr>
+      <tr><td><strong>PFAS regulation &amp; DoD cleanup mandates</strong></td><td class="delta-up">Net tailwind (with 2025 rollback at margin)</td>
+        <td>PFOA/PFOS drinking-water MCLs and the PFOA/PFOS CERCLA hazardous-substance designation were <em>retained</em> in 2025; DoD installation cleanup is a multi-decade obligation. But EPA proposed rescinding the other 4 PFAS MCLs (PFHxS, PFNA, GenX, Hazard Index) and extended PFOA/PFOS compliance to ~2031; near-term Air Force PFAS awards were throttled in FY26.</td></tr>
+      <tr><td><strong>Superfund &amp; statutory cleanup</strong></td><td class="delta-up">Durable floor</td>
+        <td>CERCLA/Superfund and DERP military cleanup are legally mandated and perpetual — a durable demand floor. (Annual contract flow still flexes with appropriations and enforcement pace, so it's a floor, not a fixed level.)</td></tr>
+      <tr><td><strong>Small-business / tribal 8(a) set-aside policy</strong></td><td>Stable</td>
+        <td>Tribal 8(a) authority (uncapped sole-source) has been resilient through the transition; the tribal cohort (~36–43 parent enterprises) held steady. A policy shift here would be the single biggest swing for the 8(a) niche.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="q14">
+  <h2>E&amp;E's Standalone Opportunity</h2>
+  <p>
+    USAspending classifies Energy and Environment, LLC (E&amp;E) as a <strong>non-tribal 8(a) small business</strong>
+    (8(a) program participant, not tribally owned). Of its <strong>34 in-scope new contracts (AWARD-only, FY19–FY26),
+    29 were won via 8(a) Sole Source</strong>. That places E&amp;E's addressable lane in the <strong>non-tribal 8(a)</strong>
+    segment — distinct from, and far smaller than, the tribal 8(a) lane that dominates 8(a) environmental work.
+  </p>
+  <table>
+    <thead><tr><th>Fiscal Year</th><th class="num">Non-tribal 8(a) segment $</th><th class="num"># firms in segment</th>
+      <th class="num">of which 8(a) sole-source</th><th class="num">E&amp;E new-contract $</th></tr></thead>
+    <tbody>
+      <tr><td>FY2021</td><td class='money'>$292M</td><td class='num'>154</td><td class='money'>$159M</td><td class='money'>$0.9M</td></tr><tr><td>FY2022</td><td class='money'>$183M</td><td class='num'>146</td><td class='money'>$144M</td><td class='money'>$0.3M</td></tr><tr><td>FY2023</td><td class='money'>$185M</td><td class='num'>127</td><td class='money'>$131M</td><td class='money'>$6.1M</td></tr><tr><td>FY2024</td><td class='money'>$196M</td><td class='num'>130</td><td class='money'>$122M</td><td class='money'>$3.6M</td></tr><tr><td>FY2025</td><td class='money'>$214M</td><td class='num'>110</td><td class='money'>$148M</td><td class='money'>$1.9M</td></tr><tr><td>FY2026 <span style='color:#b07f1a;'>(partial)</span></td><td class='money'>$50.3M</td><td class='num'>38</td><td class='money'>$13.3M</td><td class='money'>$1.6M</td></tr>
+    </tbody>
+  </table>
+  <div class="summary-grid" style="margin-top:14px;">
+    <div class="stat"><div class="stat-label">E&amp;E's addressable lane (FY25)</div><div class="stat-value">$214M</div>
+      <div class="stat-sub">non-tribal 8(a) environmental, ~110 firms</div></div>
+    <div class="stat"><div class="stat-label">E&amp;E new contracts FY25</div><div class="stat-value">$1.9M</div>
+      <div class="stat-sub">≈ 0.9% of the segment</div></div>
+    <div class="stat"><div class="stat-label">8(a) sole-source pool (non-tribal)</div><div class="stat-value">$148M</div>
+      <div class="stat-sub">E&amp;E's primary channel</div></div>
+    <div class="stat"><div class="stat-label">Segment trend</div><div class="stat-value">Flat→down</div>
+      <div class="stat-sub">204→110 firms; $264M→$214M</div></div>
+  </div>
+  <div class="callout">
+    <strong>Sizing.</strong> E&amp;E's realistic standalone opportunity is bounded by the <strong>non-tribal 8(a) environmental segment
+    (~$214M/yr across ~110 firms in FY25), of which 8(a) sole-source — its main channel — is ~$148M/yr</strong>.
+    E&amp;E captured ~$1.9M of new work in FY25 (≈0.9% of the segment). Even an aggressive doubling of share would put it near $4M/yr of
+    <em>new</em> awards. Two structural headwinds compound: the segment itself is flat-to-declining (firms 204→110 FY19→FY25), and the overall market
+    contracted sharply in FY26. E&amp;E's near-term realized revenue rests on drawing down its existing IDV capacity (~$22M of ceiling across 6 active
+    vehicles; see the E&amp;E due-diligence companion report), not on segment growth. <strong>Bottom line: a low-single-digit-$M annual new-award
+    opportunity in a niche where volume is contracting</strong> — durable because 8(a) sole-source remediation is statutorily anchored, but not a
+    growth lane on a standalone basis.
+  </div>
+</section>
+
+<section id="method">
+  <h2>Methodology</h2>
+  <ul>
+    <li><strong>Scope:</strong> NAICS 562910 (Remediation Services) + 541620 (Environmental Consulting Services) — the two unambiguously-environmental codes that hold the bulk of value. Other environmental-adjacent NAICS (924110, 541715, etc.) are broad codes mixing non-environmental work and are excluded.</li>
+    <li><strong>Universe = "new contracts":</strong> award-grain collapse (one row per contract: MAX ceiling across modifications, latest-action row for attributes). Each contract is counted <strong>once</strong>, in the FY its period of performance starts. A multi-year task order lands only in its start year.</li>
+    <li><strong>Primary FY anchor:</strong> PoP-start FY (<code>period_of_performance_start_date_fiscal_year</code>), matching the user's Power BI convention.</li>
+    <li><strong>AWARD-only dollars:</strong> Task Orders + Direct Awards. IDV (IDIQ/MATOC) pool ceilings are reported separately as capacity and never summed into market size — multi-award ceilings are not additive and the government rarely orders to ceiling.</li>
+    <li><strong>Dollar metric — and why ceiling, not spend:</strong> <code>base_and_all_options_value</code> (total potential / ceiling value of <em>new</em> awards) — the new opportunity that entered the market and is addressable by a firm pursuing new work. We deliberately do not headline obligated/outlayed dollars: those are backward-looking draw-downs on contracts often awarded years earlier and are not a new-business signal (obligated dollars are shown for reference in Section 1, where they are roughly flat). Working assumption: government spends at/near ceiling over the contract life, with variance both ways. Obligated/outlayed are available in the extract for execution views.</li>
+    <li><strong>Concentration disclosure:</strong> because ceilings book full multi-year option value into the start year, a few mega-task-orders can dominate a year (one Savannah River TO is 47% of FY24; DOE is 66%/53% of FY24/FY25). These go to incumbent cleanup JVs, so Section 1 also reports an ex-DOE "addressable" view.</li>
+    <li><strong>8(a) / tribal classification:</strong> USAspending firm flags — <code>c8a_program_participant</code> (8(a)) and <code>all_tribal</code> (ANC / NHO / American-Indian-Tribe-owned). Authoritative, not a name heuristic. Tribal firm counts are reported at both the operating-subsidiary (<code>recipient_rollup</code>) and parent-enterprise (<code>consolidated_owner</code>) grain; the parent rollup exists only for tribal rows.</li>
+    <li><strong>Window:</strong> FY2019–FY2026. <strong>FY2026 is partial</strong> (~7 months as of the 2026-05-08 snapshot) and is not annualized in the tables — treat all FY26 figures as in-progress (and snapshot/reporting lag also modestly understates FY25).</li>
+    <li><strong>Data cleaning:</strong> rows with malformed far-future PoP dates (FY2100 sentinels — including one corrupt ~$40B record) are excluded by clamping <code>pop_start_fy</code> to FY2019–FY2026; no single legitimate award in-window exceeds ~$7.3B.</li>
+    <li><strong>Source:</strong> USAspending.gov via the Microsoft Fabric master table, extraction notebook <code>extraction/env_market_extraction.py</code> → 7 peel-off parquets in <code>data/extract/</code>.</li>
+  </ul>
+</section>
+
+<section class="references" id="refs">
+  <h2>References &amp; Companion Material</h2>
+  <ol>
+    <li><strong>Companion report:</strong> <em>Federal Environmental Contracting Market — FY26 Contraction Analysis</em> (<code>env_market_analysis.html</code>) — the deep-dive on why FY26 is depressed (DOE bolus, EPA step-down, DoD/USACE pullback).</li>
+    <li>USACE Oct 17, 2025 pause of $11B in civil-works projects — CBS News, CNBC, Roll Call (Oct 2025). Verified; project list not publicly released.</li>
+    <li>EO 14151 "Ending Radical and Wasteful Government DEI Programs and Preferencing" (Jan 20, 2025); OMB M-25-13 funding pause (Jan 27, 2025, rescinded Jan 29).</li>
+    <li>Revolutionary FAR Overhaul — EO 14275 "Restoring Common Sense to Federal Procurement" (signed Apr 15, 2025); fixed-price/performance-based default, FAR amendments due Oct 13, 2025, phased in via class deviations. <a href="https://www.acquisition.gov/content/revolutionary-far-overhaul" target="_blank" rel="noopener">acquisition.gov/content/revolutionary-far-overhaul</a></li>
+    <li>PFAS (2025): EPA retained the PFOA/PFOS drinking-water MCLs and the PFOA/PFOS CERCLA hazardous-substance designation, extended compliance to ~2031, and proposed rescinding the other four PFAS MCLs. <a href="https://www.epa.gov/newsreleases/epa-announces-it-will-keep-maximum-contaminant-levels-pfoa-pfos" target="_blank" rel="noopener">EPA newsrelease</a></li>
+    <li>External review: methodology stress-tested by a 5-perspective internal review panel (2026-06) + prior Grok roundtrips archived in the project folder (<code>grok-response.md</code>, <code>grok-response-v2.md</code>, <code>grok-prompt-landscape.md</code>).</li>
+  </ol>
+  <p class="note">Underlying data: USAspending.gov contract-action records via Microsoft Fabric. Snapshot 2026-05-08. Generated by <code>analyze_landscape.py</code>.</p>
+</section>
+</div></body></html>
